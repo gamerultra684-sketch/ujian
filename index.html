@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#101827" />
+<title>Belajar PPLG XI — ASAS Semester Ganjil</title>
+<style>
+:root{--bg:#0b1220;--panel:#111c2e;--panel2:#17243a;--panel3:#1d2d46;--line:#2a3b55;--text:#edf3fb;--muted:#a9b7ca;--accent:#8b9cff;--accent2:#55d6be;--good:#45c995;--bad:#ff7885;--warn:#f2bf69;--shadow:0 18px 50px #0005;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#1c2b49 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:282px minmax(0,1fr);min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;overflow:auto;padding:24px 18px;background:#0c1524dd;border-right:1px solid var(--line);backdrop-filter:blur(16px)}.brand{display:flex;align-items:center;gap:12px;margin:2px 8px 26px}.brand-mark{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(145deg,#8295ff,#55d6be);color:#081323;font-size:21px;font-weight:900}.brand strong{display:block;font-size:15px;letter-spacing:.2px}.brand small{color:var(--muted);font-size:11px}.nav-label{margin:20px 10px 8px;color:#7789a4;font-weight:800;font-size:10px;letter-spacing:1.3px;text-transform:uppercase}.nav-btn{display:flex;width:100%;align-items:center;gap:11px;padding:10px 12px;border:0;border-radius:11px;background:transparent;color:#b9c7da;text-align:left;margin:3px 0}.nav-btn:hover,.nav-btn.active{background:#243550;color:#fff}.nav-btn .ico{width:21px;text-align:center;font-size:16px}.side-note{margin:24px 4px 6px;padding:14px;border:1px solid var(--line);border-radius:14px;background:#111d30;color:var(--muted);font-size:12px}.main{min-width:0;padding:28px clamp(18px,4vw,56px) 70px;max-width:1500px;width:100%;margin:0 auto}.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:24px}.eyebrow{color:var(--accent2);font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.topbar h1{font-size:clamp(23px,3vw,34px);line-height:1.2;margin:5px 0 0}.top-actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);border-radius:11px;padding:9px 13px;background:var(--panel2);color:var(--text);font-weight:700}.btn:hover{border-color:#7186b1;background:#22344f}.btn.primary{border-color:transparent;background:linear-gradient(120deg,#8796ff,#58d6bf);color:#081323}.btn.subtle{background:transparent}.hero{padding:26px;border:1px solid #344762;border-radius:22px;background:linear-gradient(120deg,#1c2b46,#172940 60%,#153a43);box-shadow:var(--shadow);margin-bottom:22px;position:relative;overflow:hidden}.hero:after{content:"DB · SQL · JAVA · UML";position:absolute;right:22px;bottom:8px;color:#ffffff0b;font-size:clamp(24px,5vw,58px);font-weight:1000;letter-spacing:3px;white-space:nowrap}.hero h2{font-size:clamp(21px,3vw,30px);line-height:1.25;max-width:760px;margin:8px 0}.hero p{max-width:780px;color:#c2d0e2;margin:8px 0 18px}.stats{display:flex;gap:10px;flex-wrap:wrap}.stat{padding:8px 12px;border:1px solid #ffffff25;border-radius:12px;background:#ffffff0c;font-size:12px;color:#d8e4f4}.stat b{color:#fff;font-size:15px;margin-right:5px}.grid-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0 28px}.card{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(160deg,#142137,#101a2b);padding:18px;box-shadow:0 10px 30px #0002}.card h3{margin:5px 0 7px;font-size:16px}.card p{color:var(--muted);font-size:13px;margin:0}.card .kicker{color:var(--accent2);font-size:10px;font-weight:900;letter-spacing:1px;text-transform:uppercase}.card-icon{font-size:22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:28px 0 13px}.section-head h2{font-size:21px;margin:0}.section-head p{margin:0;color:var(--muted);font-size:12px}.topic-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.topic-link{display:flex;align-items:center;gap:13px;width:100%;border:1px solid var(--line);background:#111d30;border-radius:13px;padding:13px;text-align:left;color:var(--text)}.topic-link:hover{background:#1b2b43;border-color:#7186b1}.topic-num{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#263956;color:#aebcff;font-weight:900}.topic-link small{display:block;color:var(--muted);font-size:11px}.content-panel{border:1px solid var(--line);border-radius:20px;background:#111c2deF;padding:clamp(17px,3vw,28px);box-shadow:var(--shadow)}.content-panel h2{font-size:25px;line-height:1.25;margin:5px 0 9px}.content-panel h3{margin:25px 0 8px;font-size:18px;color:#dce7ff}.content-panel h4{margin:17px 0 5px;color:#c5d2ff}.content-panel p,.content-panel li{color:#c2cede}.content-panel ul,.content-panel ol{padding-left:22px}.content-panel li{margin:5px 0}.content-panel code,.code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#0a1321;border:1px solid #2c3e58;border-radius:6px;padding:2px 5px;color:#9ee8dc;font-size:.91em}.codeblock{position:relative;background:#091321;border:1px solid #293d58;border-radius:13px;padding:15px;overflow:auto;margin:12px 0;color:#b7eadf;font:13px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre}.callout{border-left:3px solid var(--accent2);background:#17313a88;border-radius:0 12px 12px 0;padding:12px 15px;margin:14px 0;color:#d1e8e5}.callout.warn{border-color:var(--warn);background:#44351b55;color:#f6e5c3}.table-wrap{overflow:auto;margin:13px 0}table{width:100%;border-collapse:collapse;min-width:500px;font-size:13px}th,td{padding:10px 12px;text-align:left;border:1px solid var(--line);vertical-align:top}th{background:#21334e;color:#e4ecff}td{color:#c8d4e5;background:#111d2e}.pill{display:inline-block;padding:3px 8px;border-radius:99px;background:#273854;color:#cbd8f0;font-size:10px;font-weight:800;letter-spacing:.3px}.breadcrumb{color:#8fa1bc;font-size:12px;margin-bottom:8px}.chapter-nav{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.chapter-nav button{border:1px solid var(--line);border-radius:9px;padding:6px 10px;background:#111d2e;color:#bdcbe0;font-size:12px}.chapter-nav button.active{background:#344b6d;color:white}.search{width:min(100%,340px);border:1px solid var(--line);background:#0d1727;color:var(--text);border-radius:10px;padding:9px 12px}.quiz-layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:16px;align-items:start}.quiz-main{min-width:0}.quiz-side{position:sticky;top:18px}.quiz-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:14px;border:1px solid var(--line);border-radius:14px;background:#111d30;margin-bottom:14px}.quiz-controls label{font-size:12px;color:var(--muted)}.quiz-controls select{margin-left:7px;border:1px solid var(--line);background:#0b1524;color:var(--text);padding:8px;border-radius:9px}.question-card{border:1px solid var(--line);border-radius:17px;background:linear-gradient(160deg,#15243a,#111b2b);padding:20px;margin-bottom:14px}.q-meta{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.q-number{font-weight:900;color:#aebcff;font-size:12px}.q-type{font-size:10px;color:#b3c4db;border:1px solid #40516c;padding:3px 7px;border-radius:99px}.question-card h3{font-size:16px;line-height:1.55;margin:0 0 13px}.options{display:grid;gap:8px}.option{display:flex;align-items:flex-start;gap:10px;padding:11px 12px;border:1px solid #344761;background:#101c2d;border-radius:11px;cursor:pointer;color:#d7e2f1}.option:hover{border-color:#8295ff;background:#1b2b43}.option input{margin:4px 0 0;accent-color:#8b9cff;flex:0 0 auto}.option.correct{border-color:#3dbb8e;background:#12382f}.option.wrong{border-color:#e66d7b;background:#3b202a}.feedback{margin-top:12px;padding:12px 14px;border-radius:11px;font-size:13px}.feedback.good{background:#14382e;border:1px solid #2d966f;color:#c2f3df}.feedback.bad{background:#3d2029;border:1px solid #a84c5a;color:#ffd4d9}.feedback.neutral{background:#1c2d47;border:1px solid #425b7e;color:#d4e1f6}.essay-input{width:100%;min-height:145px;resize:vertical;border:1px solid #40516d;background:#0b1524;color:#edf3fb;padding:12px;border-radius:11px}.answer-key{margin-top:12px;border:1px solid #485f81;border-radius:12px;padding:13px;background:#13233a}.answer-key summary{cursor:pointer;color:#b9c8ff;font-weight:800}.answer-key p{color:#cbd7e8;font-size:13px}.quiz-side .card{position:static}.progress-track{height:8px;background:#26354b;border-radius:20px;overflow:hidden;margin:8px 0}.progress-fill{height:100%;background:linear-gradient(90deg,#8b9cff,#55d6be);width:0;transition:width .2s}.number-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0}.number-grid button{border:1px solid var(--line);border-radius:8px;background:#0d1828;color:#aab9d0;padding:7px 0;font-size:11px}.number-grid button.answered{background:#29476a;color:#fff;border-color:#597aa5}.number-grid button.current{outline:2px solid var(--accent)}.muted{color:var(--muted)}.result-box{border:1px solid #3b5877;border-radius:16px;padding:20px;background:#172941;margin:15px 0}.score{font-size:42px;font-weight:950;line-height:1.1;color:#a7f0da}.hidden{display:none!important}.toast{position:fixed;bottom:20px;right:20px;background:#203751;border:1px solid #54708e;border-radius:12px;padding:11px 15px;color:#fff;box-shadow:var(--shadow);z-index:50}.mobile-menu{display:none}.footer{color:#7789a4;text-align:center;font-size:11px;margin-top:45px;padding-top:18px;border-top:1px solid var(--line)}
+@media(max-width:1000px){.app{grid-template-columns:230px minmax(0,1fr)}.quiz-layout{grid-template-columns:minmax(0,1fr) 220px}.grid-cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.app{display:block}.sidebar{position:fixed;z-index:40;left:-290px;width:270px;transition:left .25s;box-shadow:var(--shadow)}.sidebar.open{left:0}.mobile-menu{display:inline-flex}.main{padding:18px 14px 50px}.topbar{align-items:flex-start}.top-actions{justify-content:flex-end}.hero{padding:20px}.quiz-layout{grid-template-columns:1fr}.quiz-side{position:static;order:-1}.topic-list,.grid-cards{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.hero:after{font-size:30px}.quiz-side .card{padding:13px}.number-grid{grid-template-columns:repeat(10,1fr)}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-mark">P</div><div><strong>PPLG XI • ASAS</strong><small>Belajar & latihan interaktif</small></div></div>
+  <div class="nav-label">Menu utama</div>
+  <button class="nav-btn active" data-page="home"><span class="ico">⌂</span>Beranda</button>
+  <button class="nav-btn" data-page="materials"><span class="ico">▤</span>Materi lengkap</button>
+  <button class="nav-btn" data-page="quiz"><span class="ico">✎</span>Latihan & ujian</button>
+  <button class="nav-btn" data-page="guide"><span class="ico">☷</span>Peta kisi-kisi</button>
+  <div class="nav-label">Bab materi</div>
+  <div id="chapterMenu"></div>
+  <div class="side-note"><b>Tips belajar</b><br>Pelajari konsepnya dahulu, perhatikan contoh SQL/Java, lalu kerjakan latihan. Gunakan mode Belajar untuk pembahasan langsung dan mode Ujian untuk simulasi tanpa bocoran.</div>
+</aside>
+<main class="main">
+<header class="topbar">
+  <div><div class="eyebrow">SMK • Kelas XI • Semester 3</div><h1 id="pageTitle">Pusat Belajar PPLG</h1></div>
+  <div class="top-actions"><button class="btn mobile-menu" id="menuToggle">☰</button><button class="btn subtle" id="goMaterials">Baca materi</button><button class="btn primary" id="goQuiz">Mulai latihan →</button></div>
+</header>
+<section id="homePage">
+  <div class="hero"><div class="eyebrow">Persiapan Asesmen Sumatif Akhir Semester</div><h2>Kuasai Basis Data, SQL, OOP Java, dan UML secara bertahap.</h2><p>Materi disusun mengikuti indikator pada kisi-kisi PPLG XI. Pelajari submateri, pahami contoh, lalu uji pemahaman melalui lima paket latihan yang masing-masing berisi 35 nomor.</p><div class="stats"><span class="stat"><b>12</b> kelompok materi</span><span class="stat"><b>175</b> soal latihan</span><span class="stat"><b>5 × 35</b> paket</span><span class="stat"><b>4</b> mode soal</span></div></div>
+  <div class="grid-cards">
+    <div class="card"><div class="card-icon">🗃️</div><div class="kicker">Fondasi data</div><h3>Basis Data & Arsitektur</h3><p>Flat file, relasional, skema tiga tingkat, model hierarkis, dan independensi data.</p></div>
+    <div class="card"><div class="card-icon">⌨️</div><div class="kicker">Bahasa query</div><h3>SQL & Pengelolaan Data</h3><p>DDL, DCL, TCL, normalisasi, SELECT, JOIN, agregasi, subquery, dan transaksi.</p></div>
+    <div class="card"><div class="card-icon">☕</div><div class="kicker">Pemrograman</div><h3>OOP Java</h3><p>Class, object, constructor, encapsulation, inheritance, overriding, interface, dan polymorphism.</p></div>
+    <div class="card"><div class="card-icon">◇</div><div class="kicker">Pemodelan</div><h3>UML & Use Case</h3><p>Aktor, use case, relasi include dan extend, sistem e-commerce, dan peminjaman.</p></div>
+    <div class="card"><div class="card-icon">🎯</div><div class="kicker">Latihan</div><h3>Belajar atau Ujian</h3><p>Jawaban dan penjelasan langsung, atau kerjakan simulasi ujian sebelum melihat pembahasan.</p></div>
+    <div class="card"><div class="card-icon">📚</div><div class="kicker">Strategi</div><h3>35 nomor × 5 paket</h3><p>Setiap paket mengikuti komposisi kisi-kisi dan variasi konteks soal yang serupa.</p></div>
+  </div>
+  <div class="section-head"><div><h2>Mulai dari kelompok materi</h2><p>Pilih bab untuk membaca penjelasan dan contoh.</p></div><input class="search" id="homeSearch" placeholder="Cari materi, mis. GROUP BY..." /></div>
+  <div class="topic-list" id="homeTopics"></div>
+  <div class="section-head"><div><h2>Komposisi latihan</h2><p>Komposisi mengikuti 35 nomor pada dokumen kisi-kisi.</p></div></div>
+  <div class="table-wrap"><table><thead><tr><th>Jenis soal</th><th>Jumlah per paket</th><th>Nomor</th><th>Cara menjawab</th></tr></thead><tbody><tr><td>Pilihan ganda</td><td>25</td><td>1–25</td><td>Pilih satu opsi paling tepat</td></tr><tr><td>Benar / salah</td><td>3</td><td>26–28</td><td>Tentukan benar atau salah</td></tr><tr><td>Pilihan ganda kompleks</td><td>2</td><td>29–30</td><td>Pilih semua pernyataan yang benar</td></tr><tr><td>Esai</td><td>5</td><td>31–35</td><td>Tulis jawaban; cocokkan dengan contoh dan rubrik</td></tr></tbody></table></div>
+</section>
+<section id="materialsPage" class="hidden">
+  <div class="section-head"><div><div class="eyebrow">Perpustakaan materi</div><h2>Materi lengkap dan submateri</h2><p>Gunakan daftar bab atau cari kata kunci untuk menemukan topik.</p></div><input class="search" id="materialSearch" placeholder="Cari: SAVEPOINT, this(), LEFT JOIN..." /></div>
+  <div class="chapter-nav" id="chapterTabs"></div>
+  <article class="content-panel" id="materialContent"></article>
+  <div class="chapter-nav" id="chapterBottom"></div>
+</section>
+<section id="quizPage" class="hidden">
+  <div class="section-head"><div><div class="eyebrow">Bank soal interaktif</div><h2>Latihan dan simulasi ujian</h2><p>5 paket × 35 soal. Paket berisi indikator yang sama dengan variasi konteks dan pengacakan opsi.</p></div></div>
+  <div class="quiz-controls">
+    <div><label>Paket <select id="packageSelect"><option value="0">Paket 1</option><option value="1">Paket 2</option><option value="2">Paket 3</option><option value="3">Paket 4</option><option value="4">Paket 5</option></select></label>
+    <label>Mode <select id="modeSelect"><option value="learn">Belajar — pembahasan langsung</option><option value="exam">Ujian — nilai di akhir</option></select></label></div>
+    <div><button class="btn" id="resetQuiz">Ulangi paket</button> <button class="btn primary" id="submitQuiz">Selesai / nilai ujian</button></div>
+  </div>
+  <div class="quiz-layout"><div class="quiz-main" id="questionList"></div><aside class="quiz-side"><div class="card"><div class="kicker">Progres paket</div><h3 id="progressText">0 / 35 terjawab</h3><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><div class="number-grid" id="numberGrid"></div><p class="muted" style="font-size:11px">Klik nomor untuk melompat ke soal. Esai dinilai melalui rubrik, tidak masuk skor otomatis.</p><div id="resultArea"></div></div></aside></div>
+</section>
+<section id="guidePage" class="hidden">
+  <div class="eyebrow">Panduan pemetaan soal</div><h2>Hubungan kisi-kisi dengan materi dan nomor soal</h2><p class="muted">Nomor dan indikator berikut diringkas dari dokumen kisi-kisi yang diunggah.</p>
+  <div class="table-wrap"><table><thead><tr><th>Nomor</th><th>Fokus indikator</th><th>Jenis</th></tr></thead><tbody id="guideRows"></tbody></table></div>
+  <div class="callout">Catatan: dokumen menyebut 35 soal dengan komposisi 25 PG, 3 benar/salah, 2 PG kompleks, dan 5 esai. Nomor 21–25 diberi label LIT/NUM dalam kolom bentuk pada tabel, tetapi rincian indikatornya tetap berupa soal hitungan/analisis yang disajikan sebagai pilihan ganda pada bank latihan ini agar total komposisi 25 PG tetap konsisten dengan ringkasan dokumen.</div>
+</section>
+<div class="footer">Materi latihan PPLG XI • Dibuat sebagai media belajar mandiri • Contoh SQL menggunakan sintaks umum MySQL 8 kecuali disebutkan lain.</div>
+</main>
+</div>
+<div id="toast" class="toast hidden"></div>
+<script>
+const chapters = [
+{title:'Konsep Dasar dan Peranan Basis Data',short:'Dasar basis data',icon:'🗃️',html:`
+<h2>1. Konsep Dasar dan Peranan Basis Data</h2><p>Basis data (database) adalah kumpulan data yang saling berhubungan, disimpan secara terstruktur, dan dapat diakses serta dikelola kembali. DBMS (<i>Database Management System</i>) adalah perangkat lunak untuk membuat, menyimpan, mengubah, mengamankan, dan mengambil data dari basis data.</p>
+<h3>1.1 Data, informasi, basis data, dan DBMS</h3><ul><li><b>Data</b>: fakta mentah, misalnya angka 88 atau teks “Alya”.</li><li><b>Informasi</b>: data yang sudah diolah sehingga memiliki makna, misalnya “Alya memperoleh nilai 88”.</li><li><b>Basis data</b>: tempat penyimpanan terstruktur untuk data yang saling berkaitan.</li><li><b>DBMS</b>: aplikasi pengelola database, misalnya MySQL, PostgreSQL, MariaDB, dan SQL Server.</li></ul>
+<h3>1.2 Flat file dibanding basis data relasional</h3><p>Flat file menyimpan data dalam satu file/tabel besar. Relasional menyimpan data dalam beberapa tabel yang saling terhubung melalui kunci.</p>
+<div class="table-wrap"><table><thead><tr><th>Aspek</th><th>Flat file</th><th>Relasional</th></tr></thead><tbody><tr><td>Penyimpanan</td><td>Sering satu tabel/file</td><td>Banyak tabel terhubung</td></tr><tr><td>Redundansi</td><td>Cenderung tinggi</td><td>Dikurangi melalui normalisasi</td></tr><tr><td>Konsistensi</td><td>Rawan data berbeda untuk entitas sama</td><td>Dijaga oleh PK, FK, constraint, dan transaksi</td></tr><tr><td>Relasi</td><td>Tidak dikelola secara eksplisit</td><td>Direpresentasikan dengan foreign key</td></tr></tbody></table></div>
+<h3>1.3 Anomali pada flat file</h3><ul><li><b>Update anomaly</b>: nama pelanggan tersimpan di banyak baris; saat nama berubah, sebagian baris mungkin tidak ikut diperbarui.</li><li><b>Insert anomaly</b>: data pelanggan baru sulit dimasukkan sebelum ada transaksi.</li><li><b>Delete anomaly</b>: menghapus transaksi terakhir tanpa sengaja ikut menghilangkan informasi pelanggan.</li></ul>
+<div class="callout"><b>Contoh:</b> jika nama siswa dan nama kelas ditulis berulang pada setiap baris nilai, perubahan nama kelas harus dilakukan berkali-kali. Memisahkan tabel Siswa, Kelas, dan Nilai mengurangi pengulangan.</div>
+<h3>1.4 Kapan model relasional lebih tepat?</h3><p>Gunakan model relasional ketika data memiliki entitas yang jelas, banyak relasi, perlu integritas, pencarian lintas tabel, serta perubahan data yang konsisten. Tabel biasanya memiliki primary key unik dan foreign key sebagai penghubung.</p>
+`},
+{title:'Arsitektur dan Model Basis Data',short:'Arsitektur & model',icon:'🏛️',html:`
+<h2>2. Arsitektur dan Model Basis Data</h2>
+<h3>2.1 Arsitektur tiga skema (three-schema architecture)</h3><p>Arsitektur tiga skema memisahkan cara pengguna melihat data, rancangan logis database, dan cara data disimpan secara fisik.</p>
+<div class="table-wrap"><table><thead><tr><th>Lapisan</th><th>Makna</th><th>Contoh</th></tr></thead><tbody><tr><td><b>Eksternal</b></td><td>View khusus kebutuhan pengguna/aplikasi. Bisa ada banyak view.</td><td>Guru hanya melihat nama siswa dan nilai kelasnya.</td></tr><tr><td><b>Konseptual</b></td><td>Gambaran logis seluruh database: entitas, atribut, relasi, dan batasan.</td><td>Entitas Siswa, Kelas, Nilai, beserta relasinya.</td></tr><tr><td><b>Internal</b></td><td>Cara data disimpan secara fisik: file, indeks, blok, organisasi penyimpanan.</td><td>Indeks B-tree, lokasi file, format halaman penyimpanan.</td></tr></tbody></table></div>
+<h3>2.2 Independensi data</h3><ul><li><b>Physical data independence</b>: perubahan skema internal tidak mengharuskan perubahan skema konseptual atau program pengguna. Contoh: DBMS mengganti media penyimpanan atau strategi indeks tanpa mengubah struktur tabel yang dilihat aplikasi.</li><li><b>Logical data independence</b>: perubahan skema konseptual dapat dilakukan tanpa mengubah seluruh view/program eksternal. Contoh: menambah atribut opsional dan menyesuaikan view yang relevan.</li></ul>
+<div class="callout warn">Jangan tertukar: internal = penyimpanan fisik; konseptual = struktur logis database; eksternal = tampilan sesuai pengguna.</div>
+<h3>2.3 Model basis data</h3><ul><li><b>Hierarkis</b>: bentuk pohon, setiap child umumnya memiliki satu parent; cocok untuk struktur satu-ke-banyak seperti organisasi bertingkat atau kategori bertingkat.</li><li><b>Network</b>: data terhubung seperti jaringan; satu record dapat memiliki lebih dari satu hubungan parent.</li><li><b>Relasional</b>: data dalam tabel/baris/kolom, hubungan memakai PK dan FK.</li><li><b>Document</b>: data disimpan sebagai dokumen fleksibel, misalnya JSON.</li></ul>
+<h3>2.4 Memilih model hierarkis</h3><p>Jika struktur alami berbentuk satu induk memiliki banyak anak dan hubungan bertingkat, model hierarkis mudah dipahami. Misalnya Direktur → Manajer → Supervisor → Staf. Namun hubungan banyak-ke-banyak tidak cocok direpresentasikan secara langsung dalam pohon sederhana.</p>
+`},
+{title:'Instalasi DBMS dan Pengenalan SQL',short:'Instalasi DBMS',icon:'⚙️',html:`
+<h2>3. Instalasi DBMS dan Pengenalan SQL</h2>
+<h3>3.1 DBMS, server, dan client</h3><p>DBMS dapat berjalan sebagai server. Aplikasi client (misalnya MySQL Workbench, DBeaver, phpMyAdmin, atau aplikasi backend) mengirim permintaan ke server melalui host, port, nama database, username, dan password.</p>
+<h3>3.2 Alur instalasi dan pengujian koneksi</h3><ol><li>Pasang DBMS (contoh MySQL atau MariaDB).</li><li>Pastikan service/server DBMS berjalan.</li><li>Catat host (lokal biasanya <code>localhost</code> atau <code>127.0.0.1</code>), port (MySQL umumnya <code>3306</code>), user, dan password.</li><li>Buat/pilih database, lalu uji koneksi menggunakan client.</li><li>Setelah tersambung, jalankan query sederhana seperti <code>SELECT VERSION();</code>.</li></ol>
+<h3>3.3 Mendiagnosis kegagalan koneksi</h3><div class="table-wrap"><table><thead><tr><th>Pesan/gejala</th><th>Kemungkinan penyebab</th><th>Pemeriksaan awal</th></tr></thead><tbody><tr><td>Connection refused</td><td>Server mati atau port tidak menerima koneksi</td><td>Periksa service dan port</td></tr><tr><td>Access denied</td><td>Username/password salah atau hak akses tidak cukup</td><td>Periksa akun dan privilege</td></tr><tr><td>Unknown database</td><td>Nama database salah atau database belum dibuat</td><td>Periksa ejaan dan daftar database</td></tr><tr><td>Connection timeout</td><td>Jaringan, firewall, host, atau server tidak terjangkau</td><td>Periksa host, jaringan, firewall, dan port</td></tr></tbody></table></div>
+<h3>3.4 SQL dan kelompok perintah</h3><p>SQL (<i>Structured Query Language</i>) digunakan untuk mendefinisikan struktur, mengatur akses, memproses transaksi, serta mengambil dan memanipulasi data. Kelompok perintah utama dibahas di bab berikutnya.</p>
+<div class="callout">Saat soal memberi pesan error, jangan langsung menyimpulkan password salah. Cocokkan pesan: “refused” biasanya layanan/port, “access denied” autentikasi/privilege, dan “unknown database” nama database.</div>
+`},
+{title:'DDL, DCL, dan TCL',short:'DDL • DCL • TCL',icon:'🛠️',html:`
+<h2>4. Aturan Dasar Basis Data: DDL, DCL, dan TCL</h2>
+<h3>4.1 DDL — Data Definition Language</h3><p>DDL mengatur definisi/struktur objek database, bukan sekadar isi baris.</p><ul><li><code>CREATE</code>: membuat database, tabel, view, atau index.</li><li><code>ALTER</code>: mengubah struktur objek.</li><li><code>DROP</code>: menghapus objek beserta definisinya.</li><li><code>TRUNCATE</code>: menghapus seluruh baris tabel dengan tetap mempertahankan struktur tabel (detail transaksi/rollback bergantung DBMS).</li></ul>
+<div class="codeblock">CREATE TABLE siswa (
+  id_siswa INT PRIMARY KEY,
+  nama VARCHAR(100) NOT NULL,
+  email VARCHAR(120) UNIQUE
+);
+
+ALTER TABLE siswa
+ADD COLUMN tanggal_lahir DATE;
+
+CREATE VIEW siswa_ringkas AS
+SELECT id_siswa, nama FROM siswa;
+
+CREATE INDEX idx_siswa_nama ON siswa(nama);</div>
+<p><b>Mengapa CREATE VIEW dan CREATE INDEX termasuk DDL?</b> Keduanya mendefinisikan objek database (view/index), bukan memberi hak akses atau mengubah nilai baris. Karena objek/struktur database dibuat, perintah tersebut dikelompokkan sebagai DDL.</p>
+<h3>4.2 DCL — Data Control Language</h3><p>DCL mengatur hak akses pengguna terhadap objek database.</p><div class="codeblock">GRANT SELECT ON sekolah.siswa TO 'operator'@'localhost';
+REVOKE INSERT ON sekolah.siswa FROM 'operator'@'localhost';</div><p><b>GRANT</b> memberikan privilege. <b>REVOKE</b> mencabut privilege. Prinsip <i>least privilege</i> berarti pengguna hanya memperoleh hak minimum yang dibutuhkan. Misalnya petugas laporan cukup diberi SELECT, tidak perlu DELETE atau DROP.</p>
+<h3>4.3 TCL — Transaction Control Language</h3><p>TCL mengendalikan batas transaksi. Transaksi adalah satu rangkaian operasi yang diperlakukan sebagai satu unit kerja.</p><ul><li><code>START TRANSACTION</code> / <code>BEGIN</code>: memulai transaksi.</li><li><code>COMMIT</code>: mengesahkan perubahan transaksi.</li><li><code>ROLLBACK</code>: membatalkan perubahan yang belum di-commit.</li><li><code>SAVEPOINT nama</code>: membuat titik pemulihan di dalam transaksi.</li><li><code>ROLLBACK TO nama</code>: membatalkan perubahan setelah savepoint tersebut, tetapi transaksi belum otomatis selesai.</li></ul>
+<div class="codeblock">START TRANSACTION;
+UPDATE rekening SET saldo = saldo - 100000 WHERE id = 1;
+SAVEPOINT setelah_debit;
+UPDATE rekening SET saldo = saldo + 100000 WHERE id = 2;
+ROLLBACK TO setelah_debit;
+-- perubahan setelah savepoint dibatalkan
+COMMIT;</div>
+<h3>4.4 Cara menalar SAVEPOINT</h3><p>Bayangkan urutan: mulai transaksi → perubahan A → SAVEPOINT S → perubahan B → ROLLBACK TO S. Perubahan A tetap ada dalam transaksi, perubahan B dibatalkan. Jika kemudian COMMIT, A disahkan. Jika ROLLBACK penuh sebelum commit, A juga dibatalkan.</p>
+<div class="callout warn">Jangan menganggap ROLLBACK TO SAVEPOINT sama dengan ROLLBACK penuh. ROLLBACK TO hanya kembali ke titik yang ditentukan dan transaksi masih berjalan.</div>
+`},
+{title:'Tipe Data, Constraint, dan Normalisasi',short:'Struktur & normalisasi',icon:'🧱',html:`
+<h2>5. Tipe Data, Aturan Struktur, Constraint, dan Normalisasi</h2>
+<h3>5.1 Memilih tipe data SQL</h3><div class="table-wrap"><table><thead><tr><th>Tipe</th><th>Kegunaan</th><th>Contoh</th></tr></thead><tbody><tr><td><code>INT</code></td><td>Bilangan bulat</td><td>id, jumlah barang</td></tr><tr><td><code>DECIMAL(p,s)</code></td><td>Angka desimal presisi tetap</td><td>Harga, saldo, nilai keuangan</td></tr><tr><td><code>FLOAT</code>/<code>DOUBLE</code></td><td>Bilangan pecahan perkiraan</td><td>Pengukuran ilmiah tertentu</td></tr><tr><td><code>VARCHAR(n)</code></td><td>Teks dengan panjang bervariasi</td><td>Nama, email</td></tr><tr><td><code>CHAR(n)</code></td><td>Teks panjang tetap</td><td>Kode tertentu</td></tr><tr><td><code>DATE</code></td><td>Tanggal</td><td>Tanggal lahir</td></tr><tr><td><code>DATETIME</code>/<code>TIMESTAMP</code></td><td>Tanggal dan waktu</td><td>Waktu transaksi</td></tr><tr><td><code>TEXT</code></td><td>Teks panjang</td><td>Deskripsi</td></tr></tbody></table></div>
+<h3>5.2 Constraint</h3><ul><li><b>PRIMARY KEY</b>: identitas baris, harus unik dan tidak NULL.</li><li><b>FOREIGN KEY</b>: menjaga hubungan dengan primary/unique key tabel lain.</li><li><b>NOT NULL</b>: kolom wajib memiliki nilai.</li><li><b>UNIQUE</b>: nilai tidak boleh duplikat.</li><li><b>CHECK</b>: membatasi nilai sesuai kondisi (dukungan bergantung versi DBMS).</li><li><b>DEFAULT</b>: nilai otomatis jika tidak diberikan.</li></ul>
+<div class="codeblock">CREATE TABLE akun (
+  id INT PRIMARY KEY,
+  username VARCHAR(40) NOT NULL UNIQUE,
+  email VARCHAR(120) NOT NULL UNIQUE,
+  umur INT DEFAULT 17
+);</div>
+<p>Jika kolom sekunder wajib diisi dan harus unik, gabungkan <code>NOT NULL</code> dengan <code>UNIQUE</code>. UNIQUE saja tidak selalu menjamin wajib isi karena beberapa DBMS mengizinkan NULL.</p>
+<h3>5.3 Mengapa normalisasi dibutuhkan?</h3><p>Normalisasi adalah proses mengatur tabel agar redundansi berkurang dan anomali insert, update, serta delete dapat dicegah. Normalisasi tidak sekadar “memecah tabel sebanyak mungkin”; pemecahan harus berdasarkan ketergantungan data dan tetap mempertahankan relasi yang benar.</p>
+<h3>5.4 Bentuk normal pertama (1NF)</h3><p>Setiap atribut memiliki nilai atomik/satu nilai per sel, tidak ada kelompok data berulang dalam satu kolom, dan setiap baris dapat dibedakan. Contoh tidak 1NF: kolom <code>daftar_produk</code> berisi “Buku, Pensil, Penghapus”. Solusinya pisahkan menjadi baris detail transaksi.</p>
+<h3>5.5 Bentuk normal kedua (2NF)</h3><p>Tabel sudah 1NF dan setiap atribut non-key bergantung penuh pada seluruh candidate key, bukan hanya sebagian dari kunci komposit. Pelanggaran disebut <b>partial dependency</b>.</p><p>Contoh tabel DetailNota dengan PK komposit <code>(id_nota, id_produk)</code>. <code>qty</code> bergantung pada gabungan keduanya, tetapi <code>nama_produk</code> hanya bergantung pada <code>id_produk</code>. Itu ketergantungan parsial sehingga perlu dipisah ke tabel Produk.</p>
+<h3>5.6 Bentuk normal ketiga (3NF)</h3><p>Tabel sudah 2NF dan tidak memiliki ketergantungan transitif atribut non-key terhadap primary key. Contoh: <code>id_pelanggan → id_kota → nama_kota</code>. Nama kota bergantung pada id_kota, bukan langsung pada pelanggan. Pisahkan entitas Kota agar tidak disimpan berulang di tabel pelanggan.</p>
+<h3>5.7 Contoh dekomposisi nota sampai 3NF</h3><p>Misalkan flat file nota memuat id_nota, tanggal, id_pelanggan, nama_pelanggan, id_produk, nama_produk, harga, qty.</p><ol><li><b>1NF:</b> pastikan satu baris mewakili satu produk dalam satu nota; tidak ada daftar produk dalam satu sel. Kunci baris detail dapat berupa <code>(id_nota, id_produk)</code> jika produk tidak berulang pada nota yang sama.</li><li><b>2NF:</b> pindahkan atribut yang hanya bergantung pada sebagian kunci komposit. Informasi produk seperti nama_produk (dan harga katalog) pindah ke Produk; informasi tanggal/ID pelanggan yang hanya bergantung pada id_nota pindah ke Nota. DetailNota menyimpan atribut yang bergantung pada seluruh kunci, seperti qty.</li><li><b>3NF:</b> pisahkan atribut yang bergantung transitif, misalnya nama_pelanggan ke tabel Pelanggan; jika ada id_kota dan nama_kota, buat tabel Kota terpisah.</li></ol>
+<div class="codeblock">Pelanggan(id_pelanggan PK, nama_pelanggan)
+Produk(id_produk PK, nama_produk, harga_katalog)
+Nota(id_nota PK, tanggal, id_pelanggan FK)
+DetailNota(id_nota FK, id_produk FK, qty,
+          harga_saat_transaksi,
+          PRIMARY KEY(id_nota, id_produk))</div>
+<div class="callout">Harga katalog dapat berubah, sehingga harga yang benar-benar berlaku saat transaksi bisa disimpan sebagai <code>harga_saat_transaksi</code> di DetailNota. Ini adalah nilai historis transaksi, bukan redundansi yang otomatis harus dihapus.</div>
+`},
+{title:'Query SELECT dan Klausa Pendukung',short:'SELECT & WHERE',icon:'🔎',html:`
+<h2>6. Menampilkan Data: SELECT dan Klausa Pendukung</h2>
+<h3>6.1 Bentuk dasar SELECT</h3><div class="codeblock">SELECT kolom1, kolom2
+FROM nama_tabel
+WHERE kondisi
+ORDER BY kolom1 ASC;
+
+-- Semua kolom
+SELECT * FROM siswa;
+
+-- Kolom tertentu dengan alias
+SELECT nama AS nama_siswa, nilai
+FROM nilai_siswa;</div>
+<p><code>SELECT</code> memilih kolom, <code>FROM</code> menentukan tabel, <code>WHERE</code> menyaring baris, dan <code>ORDER BY</code> mengurutkan hasil. <code>ASC</code> menaik (default), <code>DESC</code> menurun.</p>
+<h3>6.2 Operator WHERE</h3><p>Operator pembanding: <code>=</code>, <code>&lt;&gt;</code>/<code>!=</code>, <code>&gt;</code>, <code>&lt;</code>, <code>&gt;=</code>, <code>&lt;=</code>. Operator lain: <code>BETWEEN</code>, <code>IN</code>, <code>LIKE</code>, <code>IS NULL</code>, <code>IS NOT NULL</code>.</p>
+<div class="codeblock">SELECT * FROM siswa WHERE nilai >= 80;
+SELECT * FROM siswa WHERE kelas IN ('XI RPL 1','XI RPL 2');
+SELECT * FROM siswa WHERE nama LIKE 'A%';
+SELECT * FROM siswa WHERE email IS NULL;</div>
+<h3>6.3 Prioritas AND dan OR</h3><p>Dalam SQL, <code>AND</code> dievaluasi lebih dahulu daripada <code>OR</code>. Gunakan tanda kurung untuk menegaskan maksud.</p><div class="codeblock">WHERE kelas = 'XI RPL 1' OR kelas = 'XI RPL 2'
+  AND nilai >= 80;
+
+-- Setara dengan:
+WHERE kelas = 'XI RPL 1'
+   OR (kelas = 'XI RPL 2' AND nilai >= 80);
+
+-- Jika kedua kelas wajib memenuhi syarat nilai:
+WHERE (kelas = 'XI RPL 1' OR kelas = 'XI RPL 2')
+  AND nilai >= 80;</div>
+<p>Contoh penting: query tanpa tanda kurung di atas tidak berarti semua siswa dari kedua kelas harus bernilai minimal 80. Baris kelas pertama dapat lolos tanpa syarat nilai.</p>
+<h3>6.4 Urutan logis pemrosesan query</h3><p>Urutan logis umum: <code>FROM/JOIN</code> → <code>WHERE</code> → <code>GROUP BY</code> → <code>HAVING</code> → <code>SELECT</code> → <code>ORDER BY</code> → <code>LIMIT</code>. Urutan penulisan SQL berbeda dari urutan logis evaluasinya.</p>
+`},
+{title:'JOIN, Agregasi, dan Nested Query',short:'JOIN • Agregasi • Subquery',icon:'🔗',html:`
+<h2>7. JOIN, Fungsi Agregasi, dan Nested Query</h2>
+<h3>7.1 Relasi tabel dan JOIN</h3><p>JOIN menggabungkan baris dari beberapa tabel berdasarkan kondisi relasi, biasanya primary key dengan foreign key.</p>
+<div class="codeblock">SELECT s.nama, n.nilai
+FROM siswa AS s
+INNER JOIN nilai AS n
+  ON s.id_siswa = n.id_siswa;</div>
+<ul><li><b>INNER JOIN</b>: hanya baris yang memiliki pasangan di kedua tabel.</li><li><b>LEFT JOIN</b>: semua baris tabel kiri tetap muncul; kolom tabel kanan menjadi NULL jika tidak ada pasangan.</li><li><b>RIGHT JOIN</b>: semua baris tabel kanan tetap muncul; kolom tabel kiri menjadi NULL jika tidak ada pasangan.</li><li><b>FULL OUTER JOIN</b>: semua baris kedua sisi (tidak tersedia langsung di semua DBMS seperti MySQL).</li></ul>
+<p>Pilih LEFT JOIN ketika tabel kiri adalah tabel utama yang seluruh datanya harus dipertahankan. RIGHT JOIN memiliki konsep kebalikan. Jika semua siswa harus tampil termasuk yang belum memiliki nilai, letakkan Siswa di sisi kiri dan gunakan LEFT JOIN.</p>
+<h3>7.2 Duplikasi hasil JOIN</h3><p>JOIN tidak otomatis menghasilkan satu baris per siswa. Jika satu siswa memiliki tiga baris nilai, maka siswa tersebut muncul tiga kali. Ini bukan duplikasi yang salah, melainkan konsekuensi relasi satu-ke-banyak. Gunakan agregasi atau DISTINCT sesuai kebutuhan.</p>
+<h3>7.3 Fungsi agregasi</h3><div class="table-wrap"><table><thead><tr><th>Fungsi</th><th>Makna</th><th>Catatan</th></tr></thead><tbody><tr><td><code>COUNT(*)</code></td><td>Menghitung seluruh baris</td><td>Baris tetap dihitung meskipun ada kolom NULL</td></tr><tr><td><code>COUNT(kolom)</code></td><td>Menghitung nilai non-NULL di kolom</td><td>NULL tidak dihitung</td></tr><tr><td><code>SUM(kolom)</code></td><td>Menjumlahkan nilai</td><td>NULL diabaikan</td></tr><tr><td><code>AVG(kolom)</code></td><td>Menghitung rata-rata</td><td>NULL diabaikan dari pembilang dan penyebut</td></tr><tr><td><code>MIN</code>/<code>MAX</code></td><td>Nilai terkecil/terbesar</td><td>Umumnya mengabaikan NULL</td></tr></tbody></table></div>
+<h3>7.4 GROUP BY dan HAVING</h3><p><code>GROUP BY</code> mengelompokkan baris untuk dihitung per grup. <code>HAVING</code> menyaring hasil grup/agregasi, sedangkan <code>WHERE</code> menyaring baris sebelum dikelompokkan.</p><div class="codeblock">SELECT kelas, AVG(nilai) AS rata_rata, COUNT(*) AS jumlah
+FROM nilai_siswa
+WHERE semester = 1
+GROUP BY kelas
+HAVING AVG(nilai) >= 80
+ORDER BY rata_rata DESC;</div>
+<p>Query tersebut memilih data semester 1, mengelompokkan per kelas, menghitung rata-rata dan jumlah baris, menyisakan kelas dengan rata-rata minimal 80, lalu mengurutkan rata-rata terbesar lebih dahulu.</p>
+<h3>7.5 Perhitungan agregasi dan evaluasi hasil</h3><p>Jika nilai suatu grup adalah 70, 80, dan 90, maka <code>SUM=240</code>, <code>COUNT(*)=3</code>, <code>AVG=80</code>, <code>MIN=70</code>, dan <code>MAX=90</code>. Urutkan alias agregasi di ORDER BY, misalnya <code>ORDER BY rata_rata DESC</code>.</p>
+<h3>7.6 Nested query / subquery</h3><p>Subquery adalah query di dalam query lain. Untuk membandingkan setiap nilai dengan rata-rata seluruh nilai:</p><div class="codeblock">SELECT nama, nilai
+FROM siswa
+WHERE nilai > (
+  SELECT AVG(nilai) FROM siswa
+);</div>
+<p>Subquery di atas menghasilkan satu nilai (scalar), yaitu rata-rata. Query luar membandingkan nilai setiap siswa terhadap angka tersebut. Jangan menulis <code>WHERE nilai = AVG(nilai)</code> secara langsung tanpa GROUP BY karena fungsi agregasi tidak bisa digunakan begitu saja di WHERE.</p>
+<h3>7.7 Subquery dan peringkat</h3><p>Untuk mengambil grup dengan rata-rata paling tinggi, salah satu cara adalah membandingkan dengan subquery yang menghasilkan nilai maksimum rata-rata atau memakai ORDER BY dan LIMIT.</p><div class="codeblock">SELECT kelas, AVG(nilai) AS rata_rata
+FROM nilai_siswa
+GROUP BY kelas
+HAVING AVG(nilai) = (
+  SELECT MAX(rata_per_kelas)
+  FROM (
+    SELECT AVG(nilai) AS rata_per_kelas
+    FROM nilai_siswa
+    GROUP BY kelas
+  ) AS x
+);</div>
+<div class="callout warn">Agregat pada hasil JOIN bisa terhitung berulang jika relasi satu-ke-banyak menggandakan baris. Periksa dahulu tingkat detail setiap tabel sebelum menggunakan SUM/COUNT.</div>
+`},
+{title:'Manipulasi Data dan Transaksi',short:'INSERT • UPDATE • DELETE',icon:'✏️',html:`
+<h2>8. Manipulasi Data: INSERT, UPDATE, DELETE</h2>
+<h3>8.1 INSERT</h3><p>Menambahkan baris baru. Sebaiknya tuliskan nama kolom agar urutan nilai jelas.</p><div class="codeblock">INSERT INTO siswa (id_siswa, nama, kelas)
+VALUES (101, 'Alya', 'XI PPLG 1');</div>
+<h3>8.2 UPDATE</h3><p>Mengubah data yang sudah ada. Klausa WHERE menentukan baris yang diubah.</p><div class="codeblock">UPDATE siswa
+SET kelas = 'XI PPLG 2'
+WHERE id_siswa = 101;</div><div class="callout warn"><b>Bahaya UPDATE tanpa WHERE:</b> seluruh baris dalam tabel akan terkena perubahan. Sebelum menjalankan UPDATE/DELETE, uji kondisi dengan SELECT yang menggunakan WHERE yang sama.</div>
+<h3>8.3 DELETE</h3><div class="codeblock">DELETE FROM siswa
+WHERE id_siswa = 101;</div><p>Tanpa WHERE, semua baris dapat terhapus, walaupun struktur tabel tetap ada. Berbeda dengan DROP TABLE yang menghapus objek tabel.</p>
+<h3>8.4 UPDATE dalam transaksi belum di-commit</h3><p>Jika tabel mendukung transaksi dan perubahan belum di-commit, ROLLBACK dapat membatalkannya. Contoh:</p><div class="codeblock">START TRANSACTION;
+UPDATE produk SET stok = stok - 1;
+-- periksa hasil terlebih dahulu
+ROLLBACK; -- batalkan perubahan yang belum commit</div>
+<p>Apabila sudah COMMIT, ROLLBACK biasa tidak lagi membatalkan transaksi yang telah disahkan. Fitur transaksi bergantung pada storage engine dan DBMS; pada MySQL, gunakan tabel transaksional seperti InnoDB.</p>
+`},
+{title:'OOP Java: Class, Object, Constructor, Encapsulation',short:'OOP dasar Java',icon:'☕',html:`
+<h2>9. Konsep Dasar OOP Java</h2>
+<h3>9.1 Class dan object</h3><p><b>Class</b> adalah cetak biru yang mendefinisikan atribut dan perilaku. <b>Object</b> adalah instance nyata dari class yang dibuat saat program berjalan.</p><div class="codeblock">class Siswa {
+    String nama; // atribut / field
+    int nilai;
+
+    void tampilkan() { // method / perilaku
+        System.out.println(nama + " : " + nilai);
+    }
+}
+
+Siswa s1 = new Siswa(); // object
+s1.nama = "Alya";
+s1.nilai = 90;
+s1.tampilkan();</div>
+<h3>9.2 Constructor</h3><p>Constructor adalah blok khusus yang dipanggil saat object dibuat. Namanya sama dengan class, tidak memiliki tipe return, dan dapat dibuat dalam beberapa bentuk (overloading).</p><div class="codeblock">class Siswa {
+    String nama;
+    int nilai;
+
+    Siswa() { this("Belum diisi", 0); }
+
+    Siswa(String nama, int nilai) {
+        this.nama = nama;
+        this.nilai = nilai;
+    }
+}</div>
+<h3>9.3 this dan constructor chaining</h3><ul><li><code>this.atribut</code> merujuk atribut milik object saat ini, terutama ketika parameter bernama sama.</li><li><code>this(...)</code> memanggil constructor lain dalam class yang sama.</li><li>Pemanggilan <code>this(...)</code> harus menjadi pernyataan pertama dalam constructor.</li></ul><p>Pada contoh di atas, <code>new Siswa()</code> memanggil constructor tanpa parameter, lalu meneruskan inisialisasi ke constructor dengan dua parameter. Nilai akhir nama = “Belum diisi” dan nilai = 0.</p>
+<h3>9.4 Encapsulation</h3><p>Encapsulation menyembunyikan detail internal object dan mengendalikan akses melalui method. Field dibuat <code>private</code>, lalu diakses melalui getter/setter.</p><div class="codeblock">class Rekening {
+    private double saldo;
+
+    public double getSaldo() {
+        return saldo;
+    }
+
+    public void setSaldo(double saldoBaru) {
+        if (saldoBaru >= 0) {
+            saldo = saldoBaru;
+        } else {
+            System.out.println("Saldo tidak boleh negatif");
+        }
+    }
+}</div>
+<h3>9.5 Validasi setter</h3><p>Setter yang baik tidak langsung menerima semua nilai. Periksa syarat sebelum mengubah field. Jika nilai tidak valid, field lama dipertahankan atau method mengembalikan status gagal/melempar exception sesuai desain.</p><div class="callout">Jangan membuat field private lalu membiarkan setter menerima nilai apa pun tanpa validasi jika aturan kelas mewajibkan batas nilai. Tujuan encapsulation adalah menjaga konsistensi keadaan object.</div>
+`},
+{title:'Inheritance dan Overriding',short:'Inheritance',icon:'🧬',html:`
+<h2>10. Inheritance (Pewarisan) dan Overriding</h2>
+<h3>10.1 Konsep pewarisan</h3><p>Inheritance memungkinkan class turunan mewarisi anggota class induk. Di Java, gunakan kata kunci <code>extends</code>. Pewarisan membantu penggunaan ulang kode dan membentuk hubungan “is-a”.</p><div class="codeblock">class Hewan {
+    void suara() { System.out.println("Suara hewan"); }
+}
+class Kucing extends Hewan {
+    @Override
+    void suara() { System.out.println("Meong"); }
+}</div>
+<h3>10.2 Overriding</h3><p>Overriding terjadi ketika class turunan menyediakan implementasi baru untuk method instance yang diwarisi, dengan signature yang sesuai. Anotasi <code>@Override</code> membantu compiler memeriksa bahwa method benar-benar meng-override.</p>
+<h3>10.3 Keyword super</h3><ul><li><code>super.method()</code> memanggil implementasi method milik parent.</li><li><code>super(...)</code> memanggil constructor parent dan harus menjadi pernyataan pertama di constructor subclass.</li><li>Jika constructor subclass tidak menulis <code>super(...)</code>, Java mencoba memanggil constructor parent tanpa argumen secara implisit. Jika parent tidak memiliki constructor tanpa argumen, subclass wajib memanggil constructor parent yang sesuai.</li></ul>
+<div class="codeblock">class Hewan {
+    Hewan(String nama) { System.out.println("Hewan: " + nama); }
+    void suara() { System.out.println("Suara umum"); }
+}
+class Kucing extends Hewan {
+    Kucing() { super("Kucing"); }
+    @Override void suara() {
+        super.suara();
+        System.out.println("Meong");
+    }
+}</div>
+<h3>10.4 Urutan konstruktor dan method</h3><p>Saat membuat object turunan, constructor parent berjalan lebih dahulu, kemudian constructor child. Pemanggilan <code>super.suara()</code> secara eksplisit menjalankan method parent; setelah itu baris berikutnya pada method child dijalankan.</p>
+<h3>10.5 Referensi dan object</h3><p>Variabel referensi bertipe parent dapat menunjuk object subclass, misalnya <code>Hewan h = new Kucing();</code>. Method instance yang di-override dipilih berdasarkan tipe object sebenarnya saat runtime, bukan sekadar tipe variabel referensi.</p>
+`},
+{title:'Polymorphism, Abstract Class, dan Interface',short:'Polymorphism & interface',icon:'🔀',html:`
+<h2>11. Polymorphism, Abstract Class, dan Interface</h2>
+<h3>11.1 Polymorphism dan dynamic method dispatch</h3><p>Polymorphism memungkinkan satu tipe referensi digunakan untuk menunjuk object dari beberapa class turunan. Pemanggilan method instance yang di-override ditentukan berdasarkan tipe object nyata (runtime).</p><div class="codeblock">class Bentuk {
+    void gambar() { System.out.println("Bentuk umum"); }
+}
+class Lingkaran extends Bentuk {
+    @Override void gambar() { System.out.println("Gambar lingkaran"); }
+}
+class Persegi extends Bentuk {
+    @Override void gambar() { System.out.println("Gambar persegi"); }
+}
+
+Bentuk b = new Lingkaran();
+b.gambar(); // Gambar lingkaran</div>
+<p>Walaupun tipe referensi <code>Bentuk</code>, method yang berjalan adalah versi <code>Lingkaran</code>. Ini disebut dynamic method dispatch. Field dan method static tidak mengikuti mekanisme overriding instance dengan cara yang sama.</p>
+<h3>11.2 Abstract class</h3><p>Abstract class ditandai dengan <code>abstract</code>. Class ini tidak dapat dibuat object secara langsung. Ia dapat memiliki atribut, constructor, method biasa, dan abstract method (method tanpa implementasi).</p><div class="codeblock">abstract class Kendaraan {
+    abstract void bergerak();
+    void klakson() { System.out.println("Tin tin"); }
+}
+class Mobil extends Kendaraan {
+    @Override void bergerak() {
+        System.out.println("Mobil berjalan");
+    }
+}</div>
+<p>Class turunan konkret harus mengimplementasikan seluruh abstract method yang diwarisi. Jika belum, class turunan tersebut harus tetap dideklarasikan abstract.</p>
+<h3>11.3 Interface</h3><p>Interface mendefinisikan kontrak perilaku. Class dapat mengimplementasikan lebih dari satu interface menggunakan <code>implements</code>, sehingga mendukung bentuk multiple inheritance of type.</p><div class="codeblock">interface BisaTerbang {
+    void terbang();
+}
+interface BisaBerenang {
+    void berenang();
+}
+class Bebek implements BisaTerbang, BisaBerenang {
+    public void terbang() { System.out.println("Terbang rendah"); }
+    public void berenang() { System.out.println("Berenang"); }
+}</div>
+<h3>11.4 Abstract class vs interface</h3><div class="table-wrap"><table><thead><tr><th>Aspek</th><th>Abstract class</th><th>Interface</th></tr></thead><tbody><tr><td>Tujuan</td><td>Basis bersama dengan state/perilaku</td><td>Kontrak kemampuan</td></tr><tr><td>Field instance</td><td>Dapat memiliki atribut instance</td><td>Field secara default public static final</td></tr><tr><td>Constructor</td><td>Ada</td><td>Tidak memiliki constructor</td></tr><tr><td>Pewarisan</td><td>Class hanya extends satu class</td><td>Class dapat implement banyak interface</td></tr><tr><td>Method</td><td>Abstract dan concrete</td><td>Abstract; juga dapat punya default/static method pada Java modern</td></tr></tbody></table></div>
+<h3>11.5 Aturan implementasi method</h3><p>Class konkret yang mengimplementasikan interface wajib menyediakan implementasi semua abstract method yang diwajibkan, dengan akses setidaknya public. Class itu boleh menambah method lain. Jika tidak ingin melengkapi semua method, class tersebut harus abstract.</p>
+<div class="callout">Ingat tiga pembedaan: <b>extends</b> untuk mewarisi class, <b>implements</b> untuk memenuhi interface, dan <b>@Override</b> untuk menandai implementasi ulang method yang diwarisi.</div>
+`},
+{title:'UML dan Use Case Diagram',short:'UML • Use Case',icon:'◇',html:`
+<h2>12. Pengantar UML dan Use Case Diagram</h2>
+<h3>12.1 Apa itu UML?</h3><p>UML (<i>Unified Modeling Language</i>) adalah bahasa pemodelan visual untuk menggambarkan struktur dan perilaku sistem. UML membantu tim memahami kebutuhan, merancang sistem, berkomunikasi, dan mendokumentasikan keputusan sebelum implementasi.</p>
+<h3>12.2 Elemen Use Case Diagram</h3><ul><li><b>Actor</b>: peran eksternal yang berinteraksi dengan sistem, dapat berupa manusia, organisasi, atau sistem/perangkat lunak lain.</li><li><b>Use case</b>: layanan/fungsi yang disediakan sistem untuk mencapai tujuan actor, biasanya digambar sebagai oval.</li><li><b>System boundary</b>: kotak yang membatasi fungsi yang termasuk dalam sistem; actor berada di luar batas.</li><li><b>Association</b>: garis komunikasi antara actor dan use case.</li></ul>
+<h3>12.3 Actor internal dan eksternal dalam skenario</h3><p>“Internal/eksternal” biasanya dilihat dari batas sistem yang sedang dimodelkan. Pengguna seperti pelanggan, admin, dan petugas dapat menjadi actor. Sistem pembayaran pihak ketiga juga dapat menjadi actor karena berada di luar sistem e-commerce tetapi bertukar interaksi dengannya. Jangan menyamakan actor dengan komponen internal yang berada di dalam batas sistem.</p>
+<h3>12.4 Relasi include</h3><p><code>&lt;&lt;include&gt;&gt;</code> berarti sebuah use case selalu menyertakan perilaku use case lain sebagai bagian wajib dari alurnya. Cocok untuk langkah wajib yang dipakai bersama.</p><p>Contoh: “Checkout” selalu menyertakan “Validasi Keranjang”. Arah panah putus-putus mengarah dari use case utama yang memasukkan perilaku menuju use case yang disertakan.</p>
+<h3>12.5 Relasi extend</h3><p><code>&lt;&lt;extend&gt;&gt;</code> menunjukkan perilaku tambahan yang opsional atau terjadi jika kondisi tertentu terpenuhi. Use case dasar tetap dapat berjalan tanpa ekstensi.</p><p>Contoh: “Gunakan Kode Promo” memperluas “Checkout” hanya jika pelanggan mempunyai kode promo. Arah panah dari use case ekstensi menuju use case dasar yang diperluas.</p>
+<div class="table-wrap"><table><thead><tr><th>Perbandingan</th><th>Include</th><th>Extend</th></tr></thead><tbody><tr><td>Sifat</td><td>Wajib/selalu disertakan</td><td>Opsional/kondisional</td></tr><tr><td>Fungsi</td><td>Memecah langkah wajib yang dipakai ulang</td><td>Menambah skenario khusus</td></tr><tr><td>Ketergantungan</td><td>Use case utama memerlukan langkah tersebut</td><td>Use case dasar tetap bermakna tanpa ekstensi</td></tr></tbody></table></div>
+<h3>12.6 Contoh sistem peminjaman perpustakaan</h3><p>Actor: Anggota, Petugas, dan Sistem Notifikasi eksternal (jika layanan notifikasi berada di luar sistem). Use case: Login, Cari Buku, Lihat Detail Buku, Ajukan Peminjaman, Validasi Keanggotaan, Cek Ketersediaan, Catat Peminjaman, Kembalikan Buku, Hitung Denda, Bayar Denda.</p><ul><li>Ajukan Peminjaman <b>include</b> Validasi Keanggotaan dan Cek Ketersediaan karena keduanya wajib sebelum permintaan disimpan.</li><li>Kirim Notifikasi dapat menjadi langkah yang selalu disertakan atau ekstensi, tergantung aturan kebutuhan sistem.</li><li>Bayar Denda dapat menjadi <b>extend</b> Kembalikan Buku karena hanya dilakukan ketika ada denda.</li></ul>
+<h3>12.7 Mengapa pemodelan penting?</h3><p>Use case membantu memeriksa apakah kebutuhan pengguna sudah terwakili, menemukan aktor yang terlupakan, membedakan fungsi wajib dan opsional, serta mengurangi salah paham antara analis, programmer, penguji, dan pengguna.</p>
+`}
+];
+
+const guide = [
+['1','Flat file vs relasional, inkonsistensi dan solusi relasional','PG'],['2','Arsitektur tiga skema dan physical data independence','PG'],['3','Model hierarkis untuk struktur satu-ke-banyak','PG'],['4','DDL: alasan CREATE VIEW dan CREATE INDEX','PG'],['5','TCL: SAVEPOINT, UPDATE, dan ROLLBACK TO','PG'],['6','ALTER TABLE untuk menambah kolom','PG'],['7','Normalisasi 2NF dan partial dependency','PG'],['8','Constraint UNIQUE dan NOT NULL','PG'],['9','WHERE dengan prioritas AND dan OR','PG'],['10','LEFT JOIN / RIGHT JOIN untuk baris tanpa pasangan','PG'],['11','GROUP BY dan HAVING untuk agregasi','PG'],['12','Dampak UPDATE tanpa WHERE dan transaksi belum commit','PG'],['13','Subquery AVG() di klausa WHERE','PG'],['14','Perbedaan COUNT(*) dan COUNT(kolom) saat NULL','PG'],['15','Constructor chaining menggunakan this()','PG'],['16','Encapsulation dan setter dengan validasi','PG'],['17','Overriding dan pemanggilan super','PG'],['18','Polymorphism dan dynamic method dispatch','PG'],['19','Abstract class dan abstract method','PG'],['20','Use Case Diagram: include dan extend','PG'],['21','Perhitungan hasil agregasi pada SELECT/HAVING/ORDER BY','LIT/NUM'],['22','GRANT dan REVOKE untuk least privilege','LIT/NUM'],['23','Diagnosis kegagalan koneksi DBMS lokal','LIT/NUM'],['24','Identifikasi actor internal/eksternal sistem e-commerce','LIT/NUM'],['25','Perbandingan INNER JOIN dan LEFT JOIN termasuk relasi 1:N','LIT/NUM'],['26','Benar/salah kondisi ROLLBACK TO SAVEPOINT','B/S'],['27','Benar/salah overriding, referensi polimorfik, constructor','B/S'],['28','Benar/salah skema internal/konseptual dan model relasional','B/S'],['29','Pilihan ganda kompleks interface dan abstract class','PGK'],['30','Pilihan ganda kompleks normalisasi, PK/FK, redundansi','PGK'],['31','Esai dekomposisi nota dari 1NF sampai 3NF','Esai'],['32','Esai CREATE, ALTER, GRANT, dan batas transaksi','Esai'],['33','Esai JOIN, agregasi, GROUP/HAVING, dan subquery berperingkat','Esai'],['34','Esai kerangka Java: abstract, inheritance, polymorphism, interface','Esai'],['35','Esai Use Case sistem peminjaman, actor, include/extend','Esai']
+];
+
+const Q = [
+{type:'mcq',topic:1,q:'Sebuah sekolah menyimpan nama siswa, kelas, dan nama wali kelas berulang pada banyak baris. Saat wali kelas berubah, sebagian baris tidak diperbarui sehingga data berbeda-beda. Analisis dan solusi paling tepat adalah…',opts:['Terjadi inkonsistensi akibat redundansi pada flat file; pisahkan entitas ke tabel relasional dan hubungkan dengan key.','Terjadi kesalahan SELECT; ubah semua kolom menjadi TEXT.','Flat file selalu lebih konsisten daripada database relasional.','Hapus seluruh data lama dan simpan satu baris saja.'],a:0,e:'Pengulangan data memicu update anomaly. Desain relasional memisahkan entitas (misalnya Siswa, Kelas, WaliKelas) dan menghubungkannya dengan PK/FK agar satu fakta dikelola di satu tempat.'},
+{type:'mcq',topic:2,q:'DBA mengubah cara penyimpanan tabel dari satu media ke media lain dan membangun ulang indeks. Struktur tabel serta aplikasi pengguna tidak berubah. Konsep yang ditunjukkan adalah…',opts:['Logical data independence','Physical data independence','External schema','Entity integrity'],a:1,e:'Perubahan berada pada skema internal (penyimpanan fisik), sedangkan skema konseptual dan eksternal tetap. Itu adalah physical data independence.'},
+{type:'mcq',topic:2,q:'Sebuah struktur organisasi selalu memiliki satu direktur, beberapa manajer, dan setiap manajer membawahi beberapa staf. Model klasik yang paling langsung menggambarkan pola pohon satu-ke-banyak adalah…',opts:['Relasional','Hierarkis','Dokumen bebas','Flat file'],a:1,e:'Model hierarkis menyusun record sebagai pohon parent-child. Satu parent dapat memiliki banyak child sehingga sesuai untuk struktur organisasi bertingkat.'},
+{type:'mcq',topic:4,q:'Mengapa perintah CREATE VIEW dan CREATE INDEX dikelompokkan sebagai DDL?',opts:['Karena keduanya mengubah nilai setiap baris.','Karena keduanya mengatur password pengguna.','Karena keduanya mendefinisikan objek/struktur database.','Karena keduanya selalu membatalkan transaksi.'],a:2,e:'VIEW dan INDEX adalah objek database. CREATE membuat definisi objek sehingga termasuk Data Definition Language.'},
+{type:'mcq',topic:4,q:'Perhatikan transaksi berikut. Nilai awal stok = 10. Setelah UPDATE pertama stok menjadi 8, dibuat SAVEPOINT S, lalu UPDATE kedua stok menjadi 5. Kemudian ROLLBACK TO S dan COMMIT. Nilai akhir stok adalah…',opts:['10','5','8','NULL'],a:2,e:'Perubahan pertama (10→8) terjadi sebelum SAVEPOINT sehingga tetap ada. Perubahan kedua (8→5) dibatalkan oleh ROLLBACK TO S. COMMIT mengesahkan nilai 8.'},
+{type:'mcq',topic:4,q:'Sintaks yang tepat untuk menambahkan kolom tanggal_lahir bertipe DATE ke tabel siswa tanpa menghapus data yang sudah ada adalah…',opts:['ALTER TABLE siswa ADD COLUMN tanggal_lahir DATE;','DROP TABLE siswa ADD tanggal_lahir DATE;','UPDATE siswa CREATE tanggal_lahir DATE;','INSERT COLUMN tanggal_lahir DATE INTO siswa;'],a:0,e:'ALTER TABLE mengubah struktur tabel. ADD COLUMN menambahkan kolom baru dan tidak menghapus baris yang telah tersimpan.'},
+{type:'mcq',topic:5,q:'Tabel DetailNota memiliki primary key komposit (id_nota, id_produk). Kolom nama_produk hanya ditentukan oleh id_produk, bukan oleh gabungan kedua kolom. Pelanggaran normalisasi yang terjadi adalah…',opts:['Pelanggaran 1NF karena tidak ada primary key.','Pelanggaran 2NF karena terdapat partial dependency.','Pelanggaran 3NF karena semua atribut harus unik.','Tidak ada pelanggaran karena id_produk bagian dari kunci.'],a:1,e:'Dalam 2NF, setiap atribut non-key harus bergantung penuh pada seluruh candidate key. nama_produk hanya bergantung pada sebagian kunci (id_produk), sehingga terjadi partial dependency.'},
+{type:'mcq',topic:5,q:'Kolom kode_member harus selalu diisi dan setiap anggota harus memiliki kode berbeda. Constraint yang paling tepat adalah…',opts:['DEFAULT saja','NOT NULL saja','UNIQUE saja','NOT NULL dan UNIQUE'],a:3,e:'NOT NULL memastikan kolom wajib diisi; UNIQUE mencegah nilai duplikat. Keduanya memenuhi dua syarat soal.'},
+{type:'mcq',topic:6,q:`Perhatikan kondisi WHERE berikut:
+WHERE kelas = 'XI A' OR kelas = 'XI B' AND nilai >= 80
+Baris manakah yang pasti lolos karena prioritas operator SQL?`,opts:['XI A dengan nilai 60','XI B dengan nilai 60','XI C dengan nilai 95','XI B dengan nilai NULL'],a:0,e:`AND memiliki prioritas lebih tinggi daripada OR. Kondisi dibaca kelas='XI A' OR (kelas='XI B' AND nilai>=80), sehingga baris XI A tetap lolos walaupun nilainya 60.`},
+{type:'mcq',topic:7,q:'Tabel Pelanggan berada di sisi kiri dan semua pelanggan harus tetap ditampilkan meskipun belum pernah melakukan transaksi. Jenis JOIN yang tepat adalah…',opts:['INNER JOIN','LEFT JOIN','CROSS JOIN','SELF JOIN'],a:1,e:'LEFT JOIN mempertahankan seluruh baris tabel kiri (Pelanggan). Kolom transaksi akan berisi NULL untuk pelanggan yang tidak memiliki pasangan.'},
+{type:'mcq',topic:7,q:'Query ingin menampilkan kelas yang memiliki rata-rata nilai minimal 80. Klausa yang tepat untuk menyaring hasil AVG per kelompok adalah…',opts:['WHERE AVG(nilai) >= 80','ORDER BY AVG(nilai) >= 80','HAVING AVG(nilai) >= 80','LIMIT AVG(nilai) >= 80'],a:2,e:'HAVING menyaring grup setelah GROUP BY dan dapat menggunakan fungsi agregasi. WHERE menyaring baris sebelum pengelompokan.'},
+{type:'mcq',topic:8,q:'Perintah UPDATE produk SET harga = 50000; dijalankan tanpa WHERE pada tabel berisi 120 produk, di dalam transaksi yang belum di-COMMIT. Dampak yang paling tepat adalah…',opts:['Hanya produk pertama yang berubah.','Semua 120 baris berubah; perubahan masih dapat dibatalkan dengan ROLLBACK jika transaksi mendukung.','Struktur tabel terhapus.','Tidak ada baris yang berubah karena WHERE wajib secara sintaks.'],a:1,e:'Tanpa WHERE, UPDATE berlaku pada seluruh baris. Jika perubahan masih berada dalam transaksi dan belum di-commit (serta tabel memakai engine transaksional), ROLLBACK dapat membatalkannya.'},
+{type:'mcq',topic:7,q:'Untuk menampilkan siswa yang nilainya di atas rata-rata seluruh siswa, bentuk subquery yang benar adalah…',opts:['SELECT nama FROM siswa WHERE nilai > (SELECT AVG(nilai) FROM siswa);','SELECT nama FROM siswa WHERE nilai > AVG(nilai);','SELECT nama FROM siswa HAVING nilai > AVG(nilai);','SELECT AVG(nilai) FROM siswa WHERE nama > nilai;'],a:0,e:'Subquery scalar menghasilkan satu angka rata-rata. Query luar membandingkan nilai setiap baris terhadap angka tersebut.'},
+{type:'mcq',topic:7,q:'Sebuah tabel berisi 6 baris. Kolom email pada 2 baris bernilai NULL. Hasil COUNT(*) dan COUNT(email) adalah…',opts:['4 dan 6','6 dan 4','6 dan 6','4 dan 4'],a:1,e:'COUNT(*) menghitung semua baris, termasuk yang memiliki NULL. COUNT(email) hanya menghitung nilai email yang tidak NULL, yaitu 4.'},
+{type:'mcq',topic:9,q:'Perhatikan constructor berikut: Siswa() { this("Belum diisi", 0); } dan Siswa(String n, int v) { nama=n; nilai=v; }. Ketika new Siswa() dibuat, nilai atribut akhirnya adalah…',opts:['nama=null dan nilai=0','nama="Belum diisi" dan nilai=0','nama="Siswa" dan nilai=1','Terjadi error karena this() memanggil constructor lain'],a:1,e:'Constructor tanpa parameter meneruskan proses ke constructor dua parameter melalui this(...). Constructor kedua mengisi nama dan nilai dengan argumen yang diberikan.'},
+{type:'mcq',topic:9,q:'Atribut saldo harus private dan tidak boleh menerima nilai negatif. Implementasi yang paling sesuai prinsip encapsulation adalah…',opts:['Atribut public agar semua class dapat mengubahnya.','Setter langsung mengisi saldo tanpa pemeriksaan.','Setter memeriksa saldoBaru >= 0 sebelum mengubah atribut private.','Menghapus getter dan setter lalu mengakses field langsung.'],a:2,e:'Encapsulation mengendalikan akses terhadap data. Setter melakukan validasi sebelum mengubah field private sehingga keadaan object tetap konsisten.'},
+{type:'mcq',topic:10,q:'Method suara() pada class Hewan menampilkan “Suara umum”. Class Kucing meng-override method tersebut. Di dalam method suara() Kucing, super.suara() dipanggil sebelum mencetak “Meong”. Urutan output adalah…',opts:['Meong saja','Suara umum lalu Meong','Meong lalu Suara umum','Tidak ada output'],a:1,e:'super.suara() secara eksplisit menjalankan implementasi parent terlebih dahulu. Setelah kembali, baris print di subclass dijalankan.'},
+{type:'mcq',topic:11,q:'Deklarasi Bentuk b = new Lingkaran(); kemudian b.gambar();. Method gambar() telah di-override oleh Lingkaran. Implementasi yang dipanggil adalah…',opts:['Method Bentuk karena tipe variabel adalah Bentuk.','Method Lingkaran karena tipe object runtime adalah Lingkaran.','Keduanya selalu dipanggil otomatis.','Program gagal dikompilasi.'],a:1,e:'Dynamic method dispatch memilih implementasi method instance berdasarkan tipe object sebenarnya (Lingkaran), bukan tipe referensi (Bentuk).'},
+{type:'mcq',topic:11,q:'Pernyataan yang benar mengenai abstract class di Java adalah…',opts:['Dapat dibuat object langsung dengan new.','Tidak boleh memiliki constructor.','Boleh memiliki method biasa dan abstract method, tetapi tidak dapat diinstansiasi langsung.','Semua method di dalamnya wajib abstract.'],a:2,e:'Abstract class dapat berisi state, constructor, method konkret, dan abstract method. Class abstrak tidak dapat diinstansiasi secara langsung.'},
+{type:'mcq',topic:12,q:'Dalam use case sistem belanja, proses Checkout selalu menjalankan Validasi Keranjang sebagai bagian wajib. Relasi yang tepat adalah…',opts:['Checkout <<extend>> Validasi Keranjang','Checkout <<include>> Validasi Keranjang','Generalisasi actor','Association bersyarat'],a:1,e:'Include dipakai untuk perilaku yang selalu/wajib disertakan oleh use case utama. Checkout memasukkan Validasi Keranjang ke dalam alurnya.'},
+{type:'mcq',topic:7,q:'Nilai sebuah grup adalah 70, 80, dan 90. Berapa AVG(nilai) grup tersebut?',opts:['70','75','80','90'],a:2,e:'Rata-rata = (70 + 80 + 90) / 3 = 240 / 3 = 80.'},
+{type:'mcq',topic:4,q:'Petugas laporan hanya perlu membaca tabel transaksi. Kombinasi hak akses yang mencerminkan least privilege adalah…',opts:['GRANT ALL PRIVILEGES','GRANT SELECT saja pada tabel transaksi','GRANT SELECT, INSERT, UPDATE, DELETE, DROP','REVOKE SELECT lalu GRANT DELETE'],a:1,e:'Hak minimum yang dibutuhkan adalah SELECT. Jangan memberi kemampuan menambah, mengubah, menghapus, atau mengubah struktur jika tidak diperlukan.'},
+{type:'mcq',topic:3,q:'Client SQL lokal menampilkan “Connection refused” ketika menghubungi localhost:3306. Pemeriksaan awal yang paling relevan adalah…',opts:['Mengganti nama kolom pada tabel.','Memastikan service DBMS berjalan dan port 3306 sedang menerima koneksi.','Menjalankan GROUP BY.','Menambahkan primary key pada semua tabel.'],a:1,e:'Connection refused umumnya menandakan tidak ada layanan yang menerima koneksi pada host/port tersebut. Periksa status server dan port sebelum memeriksa query.'},
+{type:'mcq',topic:12,q:'Sistem e-commerce memakai layanan pembayaran dari perusahaan lain melalui API. Jika sistem yang dimodelkan adalah aplikasi e-commerce, layanan pembayaran tersebut paling tepat menjadi…',opts:['Atribut internal pada class Produk','Actor eksternal karena berinteraksi dari luar batas sistem','Use case yang tidak berhubungan','Primary key transaksi'],a:1,e:'Actor tidak harus manusia. Sistem eksternal yang berinteraksi dengan sistem yang dimodelkan, misalnya payment gateway, dapat menjadi actor eksternal.'},
+{type:'mcq',topic:7,q:'Tabel Siswa memiliki 3 siswa. Siswa A mempunyai 2 nilai, siswa B mempunyai 1 nilai, dan siswa C belum memiliki nilai. Berapa baris hasil INNER JOIN Siswa dengan Nilai dan LEFT JOIN Siswa dengan Nilai?',opts:['INNER 3, LEFT 3','INNER 2, LEFT 4','INNER 3, LEFT 4','INNER 4, LEFT 4'],a:2,e:'INNER JOIN menghasilkan satu baris per pasangan yang cocok: 2 + 1 = 3. LEFT JOIN juga mempertahankan siswa C sebagai satu baris dengan kolom Nilai NULL, sehingga 4 baris.'},
+{type:'tf',topic:4,q:'Setelah SAVEPOINT S dibuat, lalu terjadi UPDATE. Perintah ROLLBACK TO S membatalkan UPDATE setelah savepoint, tetapi perubahan sebelum savepoint tetap ada di dalam transaksi.',a:true,e:'Benar. ROLLBACK TO kembali ke savepoint, bukan membatalkan seluruh transaksi. Perubahan sebelum savepoint tetap menunggu COMMIT atau ROLLBACK penuh.'},
+{type:'tf',topic:10,q:'Jika variabel bertipe Hewan menunjuk object Kucing, pemanggilan method instance yang di-override akan selalu menjalankan method Hewan karena tipe variabel referensinya Hewan.',a:false,e:'Salah. Implementasi method instance yang di-override ditentukan oleh tipe object runtime. Untuk new Kucing(), method Kucing yang dipanggil.'},
+{type:'tf',topic:2,q:'Dalam arsitektur tiga skema, skema internal menjelaskan tampilan data menurut kebutuhan pengguna, sedangkan skema eksternal menjelaskan media penyimpanan fisik.',a:false,e:'Salah. Skema internal menjelaskan penyimpanan fisik. Skema eksternal adalah view sesuai kebutuhan pengguna. Skema konseptual menggambarkan struktur logis keseluruhan database.'},
+{type:'multi',topic:11,q:'Pilih SEMUA pernyataan yang benar mengenai interface dan abstract class di Java.',opts:['Class dapat mengimplementasikan lebih dari satu interface.','Abstract class dapat memiliki constructor.','Class konkret boleh mengabaikan semua abstract method dari interface tanpa menjadi abstract.','Interface tidak dapat diinstansiasi secara langsung.','Satu class Java dapat extends dua class sekaligus.'],a:[0,1,3],e:'Benar: class dapat implements banyak interface; abstract class dapat memiliki constructor; interface tidak dibuat object langsung. Class konkret harus memenuhi abstract method yang diwajibkan, dan class hanya dapat extends satu class langsung.'},
+{type:'multi',topic:5,q:'Pilih SEMUA pernyataan yang tepat untuk merancang database nota agar redundansi dan anomali berkurang.',opts:['Tabel Pelanggan memiliki id_pelanggan sebagai primary key.','Tabel Nota menyimpan id_pelanggan sebagai foreign key.','Tabel DetailNota dapat memakai PK komposit (id_nota, id_produk).','Semua nama pelanggan dan nama produk harus diulang pada setiap baris detail.','Foreign key membantu menjaga konsistensi hubungan antartabel.'],a:[0,1,2,4],e:'PK mengidentifikasi baris; FK menghubungkan tabel; PK komposit dapat mengidentifikasi detail nota. Mengulang nama pelanggan/produk pada setiap baris justru menambah redundansi.'},
+{type:'essay',topic:5,q:'Sebuah flat file nota berisi id_nota, tanggal, id_pelanggan, nama_pelanggan, id_produk, nama_produk, harga, dan qty. Uraikan proses dekomposisi dari 1NF sampai 3NF. Jelaskan tabel hasil, primary key/foreign key, serta alasan teoretis pemisahannya.',sample:'1NF: pastikan setiap sel atomik dan satu baris mewakili satu item pada satu nota; gunakan kunci komposit (id_nota, id_produk) untuk detail. 2NF: pisahkan atribut yang hanya bergantung pada sebagian kunci komposit. Bentuk Nota(id_nota PK, tanggal, id_pelanggan FK), Produk(id_produk PK, nama_produk, harga_katalog), dan DetailNota(id_nota FK, id_produk FK, qty, harga_saat_transaksi; PK gabungan). 3NF: pisahkan data pelanggan menjadi Pelanggan(id_pelanggan PK, nama_pelanggan), sehingga nama pelanggan bergantung pada id_pelanggan dan tidak disimpan berulang pada Nota/DetailNota. Jika ada ketergantungan transitif lain, pisahkan entitas terkait.',rubric:['1NF: menjelaskan atomisitas dan satu produk per baris.','2NF: menjelaskan partial dependency pada kunci komposit.','3NF: menjelaskan transitive dependency dan pemisahan pelanggan.','Menyebut tabel hasil serta PK/FK secara konsisten.','Memberi alasan pengurangan redundansi/anomali.'],e:'Kunci jawaban memisahkan data berdasarkan functional dependency. Pada kunci komposit (id_nota, id_produk), atribut yang bergantung hanya pada id_nota atau id_produk tidak boleh tetap berada di tabel detail jika ingin 2NF. Atribut nama_pelanggan dipisahkan ke Pelanggan untuk menghindari ketergantungan transitif dan pengulangan.'},
+{type:'essay',topic:4,q:'Tuliskan contoh kueri SQL untuk: (a) membuat tabel anggota dengan id sebagai primary key, email wajib dan unik; (b) menambahkan kolom tanggal_daftar; (c) memberi user petugas hak SELECT saja; dan (d) membuat transaksi dengan SAVEPOINT serta COMMIT/ROLLBACK TO. Jelaskan fungsi setiap kelompok perintah.',sample:'CREATE TABLE anggota (id INT PRIMARY KEY, email VARCHAR(120) NOT NULL UNIQUE);\nALTER TABLE anggota ADD COLUMN tanggal_daftar DATE;\nGRANT SELECT ON db.anggota TO \'petugas\'@\'localhost\';\nSTART TRANSACTION;\nUPDATE anggota SET email = \'baru@mail.test\' WHERE id = 1;\nSAVEPOINT cek;\n-- jika perubahan setelah savepoint perlu dibatalkan: ROLLBACK TO cek;\nCOMMIT;\nCREATE/ALTER termasuk DDL, GRANT termasuk DCL, dan START TRANSACTION/SAVEPOINT/ROLLBACK/COMMIT termasuk TCL.',rubric:['CREATE TABLE memakai PK, NOT NULL, UNIQUE dengan tepat.','ALTER TABLE ADD COLUMN benar.','GRANT hanya SELECT untuk prinsip least privilege.','Urutan TCL dan fungsi SAVEPOINT/ROLLBACK TO/COMMIT benar.','Membedakan DDL, DCL, dan TCL.'],e:'Perhatikan bahwa GRANT harus memberi hanya hak yang diperlukan. ROLLBACK TO kembali ke savepoint dan tidak otomatis mengakhiri transaksi; COMMIT mengesahkan transaksi.'},
+{type:'essay',topic:7,q:'Tabel Siswa(id_siswa,nama,kelas) berelasi satu-ke-banyak dengan Nilai(id_nilai,id_siswa,mapel,nilai). Buat query untuk menampilkan setiap kelas dengan jumlah baris nilai, rata-rata nilai, nilai tertinggi, hanya kelas dengan rata-rata minimal 80, dan urutkan rata-rata terbesar dahulu. Kemudian buat query siswa yang nilainya di atas rata-rata semua nilai.',sample:'SELECT s.kelas, COUNT(n.id_nilai) AS jumlah_nilai, AVG(n.nilai) AS rata_rata, MAX(n.nilai) AS tertinggi\nFROM Siswa s\nINNER JOIN Nilai n ON s.id_siswa = n.id_siswa\nGROUP BY s.kelas\nHAVING AVG(n.nilai) >= 80\nORDER BY rata_rata DESC;\n\nSELECT s.nama, n.nilai\nFROM Siswa s JOIN Nilai n ON s.id_siswa = n.id_siswa\nWHERE n.nilai > (SELECT AVG(nilai) FROM Nilai);',rubric:['JOIN menggunakan kondisi PK/FK yang benar.','GROUP BY dilakukan berdasarkan kelas.','COUNT, AVG, MAX digunakan dengan tepat.','HAVING menyaring rata-rata grup dan ORDER BY DESC mengurutkan.','Subquery AVG diletakkan pada WHERE untuk nilai individual.'],e:'JOIN menggabungkan identitas siswa dengan nilai. GROUP BY kelas menghasilkan satu baris per kelas. HAVING menyaring grup berdasarkan rata-rata, sedangkan subquery AVG di WHERE menghasilkan satu angka rata-rata semua nilai untuk dibandingkan dengan nilai individual.'},
+{type:'essay',topic:11,q:'Rancang kerangka program Java sederhana untuk sistem pembayaran. Gunakan abstract class Pembayaran dengan abstract method proses(), dua class turunan (Transfer dan EWallet), sebuah interface BuktiTransaksi, dan contoh pemanggilan polymorphism melalui referensi bertipe Pembayaran. Jelaskan output/perilakunya.',sample:'abstract class Pembayaran { abstract void proses(); }\ninterface BuktiTransaksi { void cetakBukti(); }\nclass Transfer extends Pembayaran implements BuktiTransaksi {\n  void proses(){ System.out.println("Proses transfer"); }\n  public void cetakBukti(){ System.out.println("Bukti transfer"); }\n}\nclass EWallet extends Pembayaran implements BuktiTransaksi {\n  void proses(){ System.out.println("Proses e-wallet"); }\n  public void cetakBukti(){ System.out.println("Bukti e-wallet"); }\n}\nPembayaran p = new Transfer(); p.proses();\np = new EWallet(); p.proses();',rubric:['Abstract class dan abstract method ditulis benar.','Dua subclass extends Pembayaran dan override proses().','Interface dideklarasikan serta diimplementasikan.','Kelas konkret memenuhi seluruh method abstrak yang diwajibkan.','Referensi parent memanggil implementasi sesuai object runtime.'],e:'Pembayaran menjadi abstraksi umum. Transfer dan EWallet menyediakan implementasi masing-masing. Interface BuktiTransaksi menjadi kontrak tambahan. Saat p menunjuk Transfer, proses Transfer berjalan; setelah p menunjuk EWallet, proses EWallet berjalan.'},
+{type:'essay',topic:12,q:'Buat rancangan Use Case Diagram secara tekstual untuk sistem peminjaman perpustakaan. Sebutkan aktor, minimal enam use case, batas sistem, relasi include yang wajib, relasi extend yang kondisional, dan alasan mengapa pemodelan dibuat sebelum pengembangan.',sample:'Aktor: Anggota, Petugas, dan Sistem Notifikasi eksternal. Batas sistem: Sistem Peminjaman Perpustakaan. Use case: Login, Cari Buku, Lihat Detail Buku, Ajukan Peminjaman, Validasi Keanggotaan, Cek Ketersediaan, Catat Peminjaman, Kembalikan Buku, Hitung Denda, Bayar Denda. Ajukan Peminjaman <<include>> Validasi Keanggotaan dan Cek Ketersediaan. Bayar Denda dapat <<extend>> Kembalikan Buku dengan kondisi jika terlambat/ada denda. Pemodelan membantu menyepakati ruang lingkup, aktor, kebutuhan wajib/opsional, dan mengurangi salah paham.',rubric:['Aktor relevan berada di luar batas sistem.','Batas sistem dan use case dibedakan.','Minimal enam use case dengan nama berbentuk tujuan/fungsi.','Include digunakan untuk proses wajib; extend untuk kondisi opsional.','Menjelaskan manfaat pemodelan kebutuhan.'],e:'Aktor adalah peran atau sistem eksternal yang berinteraksi. Include adalah bagian wajib dari use case utama. Extend adalah alur tambahan yang hanya berjalan pada kondisi tertentu. Diagram menjadi sarana komunikasi dan validasi kebutuhan sebelum implementasi.'}
+];
+
+const packageMaps = [
+{},
+{'siswa':'pegawai','Siswa':'Pegawai','siswa_id':'pegawai_id','id_siswa':'id_pegawai','nama_siswa':'nama_pegawai','nilai_siswa':'kinerja_pegawai','kelas':'divisi','XI A':'Divisi A','XI B':'Divisi B','nilai':'skor'},
+{'siswa':'anggota','Siswa':'Anggota','siswa_id':'anggota_id','id_siswa':'id_anggota','nama_siswa':'nama_anggota','nilai_siswa':'poin_anggota','kelas':'kategori','XI A':'Kategori A','XI B':'Kategori B','nilai':'poin'},
+{'siswa':'pasien','Siswa':'Pasien','siswa_id':'pasien_id','id_siswa':'id_pasien','nama_siswa':'nama_pasien','nilai_siswa':'biaya_pasien','kelas':'ruang','XI A':'Ruang A','XI B':'Ruang B','nilai':'biaya'},
+{'siswa':'peserta','Siswa':'Peserta','siswa_id':'peserta_id','id_siswa':'id_peserta','nama_siswa':'nama_peserta','nilai_siswa':'hasil_peserta','kelas':'program','XI A':'Program A','XI B':'Program B','nilai':'skor'}
+];
+function clone(x){return JSON.parse(JSON.stringify(x));}
+function shuffleVariant(item,idx,pkg){let q=clone(item);
+ if(idx===4){const rows=[[10,8,5],[20,15,7],[50,42,30],[100,90,76],[35,28,14]][pkg];const [awal,sebelumRollback,setelahUpdate]=rows;q.q=`Perhatikan transaksi berikut. Nilai awal stok = ${awal}. Setelah UPDATE pertama stok menjadi ${sebelumRollback}, dibuat SAVEPOINT S, lalu UPDATE kedua stok menjadi ${setelahUpdate}. Kemudian ROLLBACK TO S dan COMMIT. Nilai akhir stok adalah…`;q.opts=[String(awal),String(setelahUpdate),String(sebelumRollback),'NULL'];q.a=2;q.e=`Perubahan pertama (${awal}→${sebelumRollback}) terjadi sebelum SAVEPOINT sehingga tetap ada. Perubahan kedua (${sebelumRollback}→${setelahUpdate}) dibatalkan oleh ROLLBACK TO S. COMMIT mengesahkan nilai ${sebelumRollback}.`;}
+ if(idx===20){const sets=[[[70,80,90],['70','75','80','90']],[[60,75,90],['60','70','75','90']],[[65,85,95],['65','75','81,67','95']],[[50,80,100],['50','70','76,67','100']],[[72,84,96],['72','78','84','96']]][pkg];const [values,opts]=sets;const avg=values.reduce((a,b)=>a+b,0)/3;q.q=`Nilai sebuah grup adalah ${values.join(', ')}. Berapa AVG(nilai) grup tersebut?`;q.opts=opts;q.a=2;q.e=`Rata-rata = (${values.join(' + ')}) / 3 = ${values.reduce((a,b)=>a+b,0)} / 3 = ${avg.toFixed(2).replace('.',',').replace(/,00$/,'')}.`;}
+ const mp=packageMaps[pkg];for(const [a,b] of Object.entries(mp)){const re=new RegExp(a.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'g');q.q=q.q.replace(re,b);if(q.sample)q.sample=q.sample.replace(re,b);if(q.e)q.e=q.e.replace(re,b);if(q.opts)q.opts=q.opts.map(t=>t.replace(re,b));}
+ if(q.opts && (q.type==='mcq'||q.type==='multi')){const n=q.opts.length;const shift=(pkg+idx)%n;if(shift){const old=q.opts.slice();q.opts=Array.from({length:n},(_,i)=>old[(i+shift)%n]);if(Array.isArray(q.a))q.a=q.a.map(a=>(a-shift+n)%n).sort((a,b)=>a-b);else q.a=(q.a-shift+n)%n;}}
+ return q;}
+const packageNames=['Paket 1 — Dasar','Paket 2 — Konteks organisasi','Paket 3 — Konteks layanan','Paket 4 — Konteks operasional','Paket 5 — Konteks pelatihan'];
+const packages=packageNames.map((_,p)=>Q.map((q,i)=>shuffleVariant(q,i,p)));
+
+let currentPage='home',currentChapter=0,answers={},feedback={},quizMode='learn',submitted=false;
+const $=id=>document.getElementById(id);
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function showPage(page){currentPage=page;['home','materials','quiz','guide'].forEach(p=>$(p+'Page').classList.toggle('hidden',p!==page));document.querySelectorAll('.nav-btn[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));$('pageTitle').textContent=({home:'Pusat Belajar PPLG',materials:'Materi PPLG XI',quiz:'Latihan dan Ujian',guide:'Peta Kisi-kisi'})[page];$('sidebar').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});}
+function buildMenus(){const html=chapters.map((c,i)=>`<button class="nav-btn chapter-nav-btn" data-ch="${i}"><span class="ico">${c.icon}</span><span>${i+1}. ${c.short}</span></button>`).join('');$('chapterMenu').innerHTML=html;$('homeTopics').innerHTML=chapters.map((c,i)=>`<button class="topic-link" data-open-ch="${i}"><span class="topic-num">${String(i+1).padStart(2,'0')}</span><span><b>${c.title}</b><small>${c.short}</small></span><span style="margin-left:auto;color:#8296b5">→</span></button>`).join('');$('chapterTabs').innerHTML=chapters.map((c,i)=>`<button data-tab-ch="${i}">${i+1}. ${c.short}</button>`).join('');$('chapterBottom').innerHTML=chapters.map((c,i)=>`<button data-tab-ch="${i}">${i+1}</button>`).join('');document.querySelectorAll('[data-ch]').forEach(b=>b.onclick=()=>openChapter(+b.dataset.ch));document.querySelectorAll('[data-open-ch]').forEach(b=>b.onclick=()=>{showPage('materials');openChapter(+b.dataset.openCh)});document.querySelectorAll('[data-tab-ch]').forEach(b=>b.onclick=()=>openChapter(+b.dataset.tabCh));}
+function openChapter(i){currentChapter=i;const c=chapters[i];$('materialContent').innerHTML=`<div class="breadcrumb">Materi lengkap / Bab ${i+1}</div><div class="eyebrow">${c.icon} BAB ${i+1} DARI ${chapters.length}</div>${c.html}<div class="chapter-nav"><button ${i===0?'disabled':''} onclick="openChapter(${Math.max(0,i-1)})">← Bab sebelumnya</button><button onclick="openChapter(${Math.min(chapters.length-1,i+1)})">Bab berikutnya →</button><button class="btn primary" onclick="jumpQuiz(${i+1})">Latihan topik ini</button></div>`;document.querySelectorAll('[data-tab-ch]').forEach(b=>b.classList.toggle('active',+b.dataset.tabCh===i));document.querySelectorAll('.chapter-nav-btn').forEach(b=>b.classList.toggle('active',+b.dataset.ch===i));}
+function jumpQuiz(topic){showPage('quiz');renderQuiz();const first=packages[+$('packageSelect').value].findIndex(q=>q.topic===topic);if(first>=0){document.querySelector(`[data-question="${first}"]`)?.scrollIntoView({behavior:'smooth',block:'start'});}}
+function buildGuide(){$('guideRows').innerHTML=guide.map((g,i)=>`<tr><td>${g[0]}</td><td>${g[1]}</td><td><span class="pill">${g[2]}</span></td></tr>`).join('');}
+function qTypeLabel(t){return ({mcq:'Pilihan ganda',tf:'Benar / salah',multi:'Pilihan ganda kompleks',essay:'Esai'})[t]}
+function renderQuiz(){const p=+$('packageSelect').value;quizMode=$('modeSelect').value;submitted=false;answers={};feedback={};const qs=packages[p];$('resultArea').innerHTML='';$('questionList').innerHTML=qs.map((q,i)=>renderQuestion(q,i)).join('');$('numberGrid').innerHTML=qs.map((q,i)=>`<button data-jump="${i}" title="Nomor ${i+1}">${i+1}</button>`).join('');document.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>document.querySelector(`[data-question="${b.dataset.jump}"]`)?.scrollIntoView({behavior:'smooth',block:'start'}));document.querySelectorAll('[data-answer]').forEach(el=>el.addEventListener('change',()=>onAnswer(+el.closest('[data-question]').dataset.question)));document.querySelectorAll('.essay-input').forEach(el=>el.addEventListener('input',()=>{const i=+el.id.replace('essay','');answers[i]=el.value.trim();updateProgress();}));updateProgress();}
+function renderQuestion(q,i){let input='';if(q.type==='mcq'){input=`<div class="options">${q.opts.map((o,j)=>`<label class="option" data-option="${j}"><input type="radio" name="q${i}" value="${j}" data-answer> <span><b>${String.fromCharCode(65+j)}.</b> ${escapeHtml(o).replace(/\n/g,'<br>')}</span></label>`).join('')}</div>`;}else if(q.type==='tf'){input=`<div class="options"><label class="option"><input type="radio" name="q${i}" value="true" data-answer> <span>Benar</span></label><label class="option"><input type="radio" name="q${i}" value="false" data-answer> <span>Salah</span></label></div>`;}else if(q.type==='multi'){input=`<p class="muted" style="font-size:12px;margin:0 0 8px">Pilih semua pernyataan yang benar. Jawaban dapat lebih dari satu.</p><div class="options">${q.opts.map((o,j)=>`<label class="option" data-option="${j}"><input type="checkbox" value="${j}" data-answer> <span><b>${String.fromCharCode(65+j)}.</b> ${escapeHtml(o)}</span></label>`).join('')}</div><button class="btn" style="margin-top:10px" onclick="confirmMulti(${i})">Periksa jawaban</button>`;}else{input=`<textarea class="essay-input" id="essay${i}" placeholder="Tulis jawaban secara runtut. Sertakan konsep, query/kode, dan alasan..."></textarea><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:9px"><button class="btn" onclick="saveEssay(${i})">Simpan jawaban</button><details class="answer-key"><summary>Lihat contoh jawaban & rubrik</summary><p><b>Contoh jawaban:</b></p><pre class="codeblock">${escapeHtml(q.sample)}</pre><p><b>Rubrik penilaian mandiri:</b></p><ul>${q.rubric.map(x=>`<li>${escapeHtml(x)}</li>`).join('')}</ul><p>${escapeHtml(q.e)}</p></details></div>`;}
+ return `<article class="question-card" data-question="${i}" id="question${i}"><div class="q-meta"><span class="q-number">NOMOR ${i+1}</span><span class="q-type">${qTypeLabel(q.type)}</span><span class="pill">${chapters[q.topic-1]?.short||'Materi'}</span></div><h3>${escapeHtml(q.q).replace(/\n/g,'<br>')}</h3>${input}<div id="feedback${i}"></div></article>`;}
+function confirmMulti(i){onAnswer(i,true)}
+function saveEssay(i){answers[i]=($('essay'+i).value||'').trim();feedback[i]=true;setFeedback(i,'neutral','Jawaban esai tersimpan. Cocokkan isi jawaban dengan contoh dan rubrik penilaian mandiri di atas.');updateProgress();}
+function onAnswer(i,force=false){if(submitted)return;const q=packages[+$('packageSelect').value][i];let val;if(q.type==='mcq'){const el=document.querySelector(`input[name="q${i}"]:checked`);if(!el)return;val=+el.value;}else if(q.type==='tf'){const el=document.querySelector(`input[name="q${i}"]:checked`);if(!el)return;val=el.value==='true';}else if(q.type==='multi'){val=[...document.querySelectorAll(`[data-question="${i}"] input[type=checkbox]:checked`)].map(e=>+e.value);if(!force)return;if(!val.length){setFeedback(i,'neutral','Pilih minimal satu pernyataan, lalu tekan Periksa jawaban.');return;}}else return;answers[i]=val;updateProgress();if(quizMode==='learn'){const ok=isCorrect(q,val);feedback[i]=true;showCorrectOptions(i,q,val);setFeedback(i,ok?'good':'bad',(ok?'Benar! ':'Belum tepat. ')+q.e);}}
+function isCorrect(q,v){if(q.type==='mcq'||q.type==='tf')return v===q.a;if(q.type==='multi')return Array.isArray(v)&&v.slice().sort().join(',')===q.a.slice().sort().join(',');return false;}
+function showCorrectOptions(i,q,val){document.querySelectorAll(`[data-question="${i}"] [data-option]`).forEach(l=>l.classList.remove('correct','wrong'));if(q.type==='mcq'){document.querySelectorAll(`[data-question="${i}"] [data-option]`).forEach(l=>{const j=+l.dataset.option;if(j===q.a)l.classList.add('correct');else if(j===val)l.classList.add('wrong');});}else if(q.type==='multi'){document.querySelectorAll(`[data-question="${i}"] [data-option]`).forEach(l=>{const j=+l.dataset.option;if(q.a.includes(j))l.classList.add('correct');else if(val.includes(j))l.classList.add('wrong');});}else if(q.type==='tf'){const labs=document.querySelectorAll(`[data-question="${i}"] .option`);labs.forEach((l,j)=>{if((j===0)===q.a)l.classList.add('correct');else if((j===0)===val)l.classList.add('wrong');});}}
+function setFeedback(i,kind,msg){$('feedback'+i).innerHTML=`<div class="feedback ${kind}">${escapeHtml(msg)}</div>`;}
+function updateProgress(){let count=Object.keys(answers).length;let pct=count/35*100;$('progressText').textContent=`${count} / 35 terjawab`;$('progressFill').style.width=pct+'%';document.querySelectorAll('[data-jump]').forEach(b=>{const i=+b.dataset.jump;b.classList.toggle('answered',answers[i]!==undefined);});}
+function submitQuiz(){if(submitted)return;const p=+$('packageSelect').value;const qs=packages[p];const missing=qs.filter((q,i)=>answers[i]===undefined).length;if(quizMode==='exam'&&missing>0&&!confirm(`Masih ada ${missing} soal yang belum dijawab. Tetap kumpulkan?`))return;submitted=true;let correct=0,auto=0,essay=0;qs.forEach((q,i)=>{if(q.type==='essay'){essay++;if(answers[i]===undefined)answers[i]='';return;}auto++;const val=answers[i];const ok=val!==undefined&&isCorrect(q,val);if(ok)correct++;showCorrectOptions(i,q,val);setFeedback(i,ok?'good':'bad',(ok?'Benar. ':'Salah atau belum dijawab. ')+q.e);});const score=Math.round(correct/auto*100);$('resultArea').innerHTML=`<div class="result-box"><div class="eyebrow">Hasil paket ${p+1}</div><div class="score">${correct}/${auto}</div><b>${score} / 100</b><p class="muted" style="font-size:12px">Skor otomatis hanya menghitung 30 soal objektif. ${essay} soal esai dinilai mandiri menggunakan contoh jawaban dan rubrik.</p><button class="btn" onclick="window.print()">Cetak hasil</button></div>`;updateProgress();}
+function resetQuiz(){if(!confirm('Ulangi paket ini dan hapus jawaban saat ini?'))return;renderQuiz();}
+function toast(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),2200)}
+
+buildMenus();buildGuide();openChapter(0);showPage('home');renderQuiz();
+$('goMaterials').onclick=()=>showPage('materials');$('goQuiz').onclick=()=>showPage('quiz');$('menuToggle').onclick=()=>$('sidebar').classList.toggle('open');document.querySelectorAll('.nav-btn[data-page]').forEach(b=>b.onclick=()=>showPage(b.dataset.page));$('packageSelect').onchange=renderQuiz;$('modeSelect').onchange=()=>{renderQuiz();toast($('modeSelect').value==='learn'?'Mode Belajar aktif':'Mode Ujian aktif')};$('resetQuiz').onclick=resetQuiz;$('submitQuiz').onclick=submitQuiz;
+$('homeSearch').oninput=e=>{const v=e.target.value.toLowerCase();document.querySelectorAll('#homeTopics .topic-link').forEach((b,i)=>b.classList.toggle('hidden',!chapters[i].title.toLowerCase().includes(v)&&!chapters[i].html.toLowerCase().includes(v)));};
+$('materialSearch').oninput=e=>{const v=e.target.value.toLowerCase();if(!v){openChapter(currentChapter);return;}const i=chapters.findIndex(c=>(c.title+' '+c.html).toLowerCase().includes(v));if(i>=0)openChapter(i);else $('materialContent').innerHTML='<div class="callout warn">Kata kunci belum ditemukan. Coba istilah lain seperti SELECT, SAVEPOINT, constructor, atau include.</div>';};
+window.jumpQuiz=jumpQuiz;window.openChapter=openChapter;window.confirmMulti=confirmMulti;window.saveEssay=saveEssay;
+</script>
+</body>
+</html>
